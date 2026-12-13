@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="tnq_finance.PnlReport">
+        <div class="o_action o_tnq_finance_pnl">
+            <Layout display="{ controlPanel: {} }">
+                <t t-set-slot="control-panel-buttons">
+                    <div class="d-flex align-items-center gap-2">
+                        <select class="form-select w-auto" t-on-change="(ev) => this.onMonthChange(ev)"
+                                t-if="this.state.data &amp;&amp; this.state.data.months.length">
+                            <t t-foreach="this.state.data.months" t-as="m" t-key="m.month">
+                                <option t-att-value="m.month" t-att-selected="m.month === this.state.month">
+                                    <t t-out="m.name"/><t t-if="m.state !== 'published'"> (not published)</t><t t-if="m.partial"> (provisional)</t>
+                                </option>
+                            </t>
+                        </select>
+                        <button class="btn btn-secondary" t-if="this.state.data &amp;&amp; this.state.data.period_id"
+                                t-on-click="() => this.print()">Print PDF</button>
+                    </div>
+                </t>
+                <div class="o_tnq_finance_pnl_body p-3">
+                    <t t-if="this.state.loading">
+                        <div class="text-muted">Loading…</div>
+                    </t>
+                    <t t-elif="!this.state.data.month">
+                        <div class="alert alert-info">No published period is available yet.</div>
+                    </t>
+                    <t t-elif="!this.state.data.entities.length">
+                        <div class="alert alert-info">Nothing to show in your scope for this month.</div>
+                    </t>
+                    <t t-else="">
+                        <div class="alert alert-warning py-2 small" t-if="this.state.data.partial_as_of">
+                            The month is not over: provisional figures up to <strong t-out="this.state.data.partial_as_of"/>.
+                            Bench and monthly internal charges only cover the days elapsed.
+                        </div>
+                        <p class="text-muted small mb-2">
+                            Month <strong t-out="this.state.data.month_name"/>
+                            <t t-if="this.state.data.previous_name">, compared with <t t-out="this.state.data.previous_name"/></t>.
+                            Direct labor = hours × standard rates (not salaries). Click a line for the cost breakdown.
+                            <t t-if="this.hasCharges"> For autonomous units GM2 is the unit result, after internal charges.</t>
+                        </p>
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover align-middle text-nowrap o_tnq_finance_table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th class="text-end">Revenue</th>
+                                        <th class="text-end">Direct labor</th>
+                                        <th class="text-end">Direct other</th>
+                                        <th class="text-end">GM1</th>
+                                        <th class="text-end">GM1 %</th>
+                                        <th class="text-end">Overhead</th>
+                                        <th class="text-end">Bench</th>
+                                        <th class="text-end" t-if="this.hasCharges">Internal charges</th>
+                                        <th class="text-end">GM2</th>
+                                        <th class="text-end">GM2 %</th>
+                                        <th class="text-end">vs prev.</th>
+                                        <th t-if="this.state.data.can_drilldown"/>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-foreach="this.state.data.entities" t-as="entity" t-key="entity.id">
+                                        <t t-call="tnq_finance.PnlReportRow"/>
+                                    </t>
+                                </tbody>
+                                <tfoot t-if="this.state.data.total &amp;&amp; this.state.data.entities.length &gt; 1">
+                                    <t t-set="entity" t-value="this.state.data.total"/>
+                                    <t t-call="tnq_finance.PnlReportRow">
+                                        <t t-set="is_total" t-value="true"/>
+                                    </t>
+                                </tfoot>
+                            </table>
+                            <div t-if="this.state.data.total_note &amp;&amp; this.state.data.entities.length &gt; 1"
+                                 class="small text-muted fst-italic o_tnq_finance_total_note" t-out="this.state.data.total_note"/>
+                        </div>
+                    </t>
+                </div>
+            </Layout>
+        </div>
+    </t>
+
+    <t t-name="tnq_finance.PnlReportRow">
+        <tr t-att-class="(is_total ? 'fw-bold table-light ' : '') + 'o_tnq_finance_entity'" t-on-click="() => this.toggle(entity)"
+            style="cursor: pointer;">
+            <td>
+                <i t-att-class="this.isExpanded(entity) ? 'fa fa-caret-down me-1' : 'fa fa-caret-right me-1'"/>
+                <t t-out="entity.name"/>
+                <span t-if="entity.guarded" class="badge text-bg-light ms-1"
+                      title="Small team: labor and other direct costs are merged to protect individual costs">small team</span>
+            </td>
+            <td class="text-end" t-out="this.money(entity.values.revenue)"/>
+            <t t-if="entity.guarded">
+                <td class="text-end text-muted" colspan="2" t-out="this.money(entity.values.direct_total)"/>
+            </t>
+            <t t-else="">
+                <td class="text-end" t-out="this.money(entity.values.direct_labor)"/>
+                <td class="text-end" t-out="this.money(entity.values.direct_other)"/>
+            </t>
+            <td class="text-end" t-out="this.money(entity.values.gm1)"/>
+            <td class="text-end" t-out="this.pct(entity.values.gm1_pct)"/>
+            <td class="text-end" t-out="this.money(entity.values.overhead)"/>
+            <td class="text-end" t-out="this.money(entity.values.bench)"/>
+            <td class="text-end" t-if="this.hasCharges" t-out="entity.values.charges ? this.money(entity.values.charges) : ''"/>
+            <td t-att-class="'text-end ' + (entity.values.gm2 &lt; 0 ? 'text-danger' : '')" t-out="this.money(entity.values.gm2)"/>
+            <td class="text-end" t-out="this.pct(entity.values.gm2_pct)"/>
+            <td t-att-class="'text-end small ' + this.deltaClass(entity, 'gm2')" t-out="this.delta(entity, 'gm2')"/>
+            <td t-if="this.state.data.can_drilldown" class="text-end">
+                <button t-if="!is_total" class="btn btn-link btn-sm p-0" title="Source lines"
+                        t-on-click.stop="() => this.drilldown(entity)"><i class="fa fa-search"/></button>
+            </td>
+        </tr>
+        <t t-if="this.isExpanded(entity)">
+            <t t-foreach="this.rowsOf(entity)" t-as="row" t-key="row.uid">
+                <tr t-if="row.kind === 'section'" class="small fw-semibold o_tnq_finance_section">
+                    <td class="ps-4" t-out="row.label"/>
+                    <td class="text-end" t-out="this.money(row.amount)"/>
+                    <td t-att-colspan="this.colCount - 2"/>
+                </tr>
+                <tr t-elif="row.kind === 'subtotal'" class="small fw-bold border-top">
+                    <td class="ps-4" t-out="row.label"/>
+                    <td t-att-class="'text-end ' + (row.amount &lt; 0 ? 'text-danger' : '')" t-out="this.money(row.amount)"/>
+                    <td t-att-colspan="this.colCount - 2"/>
+                </tr>
+                <t t-else="">
+                    <tr class="text-muted small">
+                        <td class="ps-5">
+                            <t t-if="!entity.autonomous"><t t-out="row.section"/>: </t><t t-out="row.label"/>
+                            <t t-if="row.hours !== undefined"> (<t t-out="this.hours(row.hours)"/> h)</t>
+                        </td>
+                        <td class="text-end" t-out="this.money(row.amount)"/>
+                        <td class="text-end" colspan="2">
+                            <t t-if="row.previous !== null &amp;&amp; row.previous !== undefined">prev. <t t-out="this.money(row.previous)"/></t>
+                        </td>
+                        <td t-att-colspan="this.colCount - 4"/>
+                    </tr>
+                    <t t-if="row.details">
+                        <tr t-foreach="row.details" t-as="detail" t-key="detail.label" class="text-muted small fst-italic">
+                            <td class="ps-5"><span class="ps-3" t-out="detail.label"/></td>
+                            <td class="text-end" t-out="this.money(detail.amount)"/>
+                            <td t-att-colspan="this.colCount - 2"/>
+                        </tr>
+                    </t>
+                </t>
+            </t>
+            <tr t-if="entity.values.has_hidden" class="text-muted small">
+                <td t-att-colspan="this.colCount" class="ps-4">Totals include costs that are not itemized at your access level.</td>
+            </tr>
+            <tr t-if="this.scope === 'company' &amp;&amp; entity.values.labor_variance !== undefined" class="small">
+                <td class="ps-4">Labor cost variance (real payroll − standard labor), executive only</td>
+                <td class="text-end" t-out="this.money(entity.values.labor_variance)"/>
+                <td colspan="2" class="text-end">Net: <t t-out="this.money(entity.values.net)"/></td>
+                <td t-att-colspan="this.colCount - 4"/>
+            </tr>
+        </t>
+        <tr t-if="this.hasPending(entity) &amp;&amp; (this.isExpanded(entity) || !is_total)" class="table-warning small o_tnq_finance_pending">
+            <td class="ps-4">
+                <i class="fa fa-exclamation-triangle me-1"/><strong>Suspense items</strong> (shown, not counted)
+            </td>
+            <td class="text-end" colspan="3">
+                <t t-if="entity.values.pending_in">Pending revenue – awaiting confirmation: <strong t-out="this.money(entity.values.pending_in)"/></t>
+            </td>
+            <td class="text-end" colspan="3">
+                <t t-if="entity.values.pending_out">Pending cost – awaiting confirmation: <strong t-out="this.money(entity.values.pending_out)"/></t>
+            </td>
+            <td t-att-colspan="this.colCount - 7" class="text-end">
+                <a t-if="this.canOpenSuspense" href="#" t-on-click.prevent.stop="() => this.openSuspense()">Open the suspense items</a>
+            </td>
+        </tr>
+    </t>
+</templates>

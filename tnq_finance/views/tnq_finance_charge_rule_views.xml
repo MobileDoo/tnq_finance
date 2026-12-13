@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_charge_rule_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.charge.rule.list</field>
+        <field name="model">tnq.finance.charge.rule</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="basis"/>
+                <field name="rate" invisible="basis == 'per_level'"/>
+                <field name="department_ids" widget="many2many_tags"/>
+                <field name="bucket_id" optional="hide"/>
+                <field name="min_amount" optional="hide"/>
+                <field name="max_amount" optional="hide"/>
+                <field name="date_from" optional="show"/>
+                <field name="date_to" optional="show"/>
+                <field name="spread_to_projects" optional="hide"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="active" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_charge_rule_view_form" model="ir.ui.view">
+        <field name="name">tnq.finance.charge.rule.form</field>
+        <field name="model">tnq.finance.charge.rule</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. HR service fee"/></h1>
+                    </div>
+                    <group>
+                        <group string="Calculation">
+                            <field name="basis" widget="radio"/>
+                            <field name="rate" invisible="basis == 'per_level'"/>
+                            <field name="category_ids" widget="many2many_tags" invisible="basis != 'percent'"
+                                   placeholder="Chargeable categories"/>
+                            <field name="min_amount"/>
+                            <field name="max_amount"/>
+                        </group>
+                        <group string="Scope">
+                            <field name="department_ids" widget="many2many_tags"
+                                   placeholder="Every autonomous department"/>
+                            <field name="bucket_id"/>
+                            <field name="date_from"/>
+                            <field name="date_to"/>
+                            <field name="spread_to_projects"/>
+                            <field name="active" invisible="1"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <field name="level_line_ids" invisible="basis != 'per_level'">
+                        <list editable="bottom">
+                            <field name="grade_id"/>
+                            <field name="amount"/>
+                            <field name="currency_id" column_invisible="1"/>
+                        </list>
+                    </field>
+                    <div class="text-muted small">
+                        A rule naming departments overrides the generic rule with the same name for those departments.
+                        Charges are prices set by the company, not the real cost of the shared services.
+                    </div>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="tnq_finance_charge_rule_view_search" model="ir.ui.view">
+        <field name="name">tnq.finance.charge.rule.search</field>
+        <field name="model">tnq.finance.charge.rule</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="department_ids"/>
+                <filter name="f_archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="g_basis" string="Basis" context="{'group_by': 'basis'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="tnq_finance_charge_rule_action" model="ir.actions.act_window">
+        <field name="name">Internal charge rules</field>
+        <field name="res_model">tnq.finance.charge.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Define the internal charges of autonomous departments</p>
+            <p>Percentage of revenue, amount per head, per cost grade or a fixed monthly amount, with optional
+                monthly minimum and maximum.</p>
+        </field>
+    </record>
+</odoo>

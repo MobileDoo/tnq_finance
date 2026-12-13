@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_revenue_entry_wizard_view_form" model="ir.ui.view">
+        <field name="name">tnq.finance.revenue.entry.wizard.form</field>
+        <field name="model">tnq.finance.revenue.entry.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <field name="mode" invisible="1"/>
+                <field name="entry_id" invisible="1"/>
+                <field name="currency_id" invisible="1"/>
+                <group>
+                    <field name="reason" invisible="mode != 'reject'" required="mode == 'reject'"
+                           placeholder="Why is this amount not accepted?"/>
+                    <field name="amount" invisible="mode != 'adjust'"/>
+                </group>
+                <p class="text-muted" invisible="mode != 'adjust'">
+                    The entry is sent again to the buyer for confirmation with the new amount;
+                    recomputing the period keeps it.
+                </p>
+                <footer>
+                    <button name="action_apply" type="object" string="Reject" class="btn-primary"
+                            invisible="mode != 'reject'"/>
+                    <button name="action_apply" type="object" string="Adjust and send again" class="btn-primary"
+                            invisible="mode != 'adjust'"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="tnq_finance_revenue_entry_wizard_action" model="ir.actions.act_window">
+        <field name="name">Revenue entry</field>
+        <field name="res_model">tnq.finance.revenue.entry.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+    <record id="tnq_finance_revenue_entry_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.revenue.entry.list</field>
+        <field name="model">tnq.finance.revenue.entry</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="state == 'rejected'" decoration-info="state == 'to_confirm'"
+                  decoration-muted="state in ('draft', 'written_off')">
+                <field name="month" widget="date" options="{'format': 'MM/yyyy'}"/>
+                <field name="name"/>
+                <field name="category_id"/>
+                <field name="seller_department_id"/>
+                <field name="buyer_department_id" optional="show"/>
+                <field name="project_id" optional="hide"/>
+                <field name="origin" optional="hide"/>
+                <field name="hours" optional="hide"/>
+                <field name="amount" sum="Total"/>
+                <field name="days_pending" optional="show" invisible="not days_pending"
+                       decoration-danger="escalated_on"/>
+                <field name="escalated_on" column_invisible="1"/>
+                <field name="state" widget="badge" decoration-info="state == 'to_confirm'"
+                       decoration-success="state == 'confirmed'" decoration-danger="state == 'rejected'"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_suspense_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.revenue.entry.suspense.list</field>
+        <field name="model">tnq.finance.revenue.entry</field>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="state == 'rejected'" create="0">
+                <field name="month" widget="date" options="{'format': 'MM/yyyy'}"/>
+                <field name="name"/>
+                <field name="seller_department_id"/>
+                <field name="buyer_department_id"/>
+                <field name="buyer_project_id" optional="show"/>
+                <field name="hours" optional="show"/>
+                <field name="amount" sum="Total"/>
+                <field name="days_pending"/>
+                <field name="reject_reason" optional="show"/>
+                <field name="state" widget="badge" decoration-info="state == 'to_confirm'"
+                       decoration-danger="state == 'rejected'"/>
+                <field name="currency_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_revenue_entry_view_form" model="ir.ui.view">
+        <field name="name">tnq.finance.revenue.entry.form</field>
+        <field name="model">tnq.finance.revenue.entry</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_submit" type="object" string="Send for confirmation" class="btn-primary"
+                            invisible="state != 'draft' or not (is_seller_manager or is_executive)"/>
+                    <button name="action_confirm" type="object" string="Confirm" class="btn-primary"
+                            invisible="state != 'to_confirm' or not can_confirm"/>
+                    <button name="%(tnq_finance_revenue_entry_wizard_action)d" type="action" string="Reject"
+                            context="{'default_entry_id': id, 'default_mode': 'reject'}"
+                            invisible="state != 'to_confirm' or not can_confirm"/>
+                    <button name="action_assign_to_buyer" type="object" string="Assign to the buyer"
+                            class="btn-primary" invisible="state != 'rejected' or not is_executive"
+                            confirm="Count the entry as confirmed by the buyer department?"/>
+                    <button name="action_write_off" type="object" string="Write off"
+                            invisible="state != 'rejected' or not is_executive"
+                            confirm="The cost stays with the seller department and no revenue is recorded. Continue?"/>
+                    <button name="%(tnq_finance_revenue_entry_wizard_action)d" type="action" string="Adjust"
+                            context="{'default_entry_id': id, 'default_mode': 'adjust', 'default_amount': amount}"
+                            invisible="state not in ('to_confirm', 'rejected') or not is_executive"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,to_confirm,confirmed"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning mb-2" role="alert" invisible="state not in ('to_confirm', 'rejected')">
+                        Suspense item: shown in the P&amp;L of both departments but not counted until it is confirmed.
+                        <span invisible="not days_pending">Pending for <field name="days_pending" class="oe_inline"/> days.</span>
+                        <span class="text-danger" invisible="not escalated_on or state != 'to_confirm'"> Escalated to the executives on <field name="escalated_on" class="oe_inline" readonly="1"/>.</span>
+                    </div>
+                    <div class="alert alert-danger mb-2" role="alert" invisible="state != 'rejected'">
+                        <strong>Rejected:</strong> <field name="reject_reason" readonly="1" class="oe_inline"/>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" readonly="state != 'draft' or origin != 'manual'"
+                                   placeholder="e.g. QA support for the mobile team"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="month" readonly="state != 'draft' or origin != 'manual'"
+                                   options="{'format': 'MM/yyyy'}"/>
+                            <field name="carried_from_month" invisible="not carried_from_month"
+                                   options="{'format': 'MM/yyyy'}"/>
+                            <field name="category_id" readonly="state != 'draft' or origin != 'manual'"
+                                   options="{'no_create': True}"/>
+                            <field name="seller_department_id" readonly="state != 'draft' or origin != 'manual'"
+                                   options="{'no_create': True}"/>
+                            <field name="project_id" readonly="state != 'draft' or origin != 'manual'"
+                                   options="{'no_create': True}"/>
+                            <field name="amount" readonly="state != 'draft' or origin != 'manual'"/>
+                            <field name="hours" invisible="origin != 'timesheet'"/>
+                        </group>
+                        <group>
+                            <field name="category_internal" invisible="1"/>
+                            <field name="buyer_kind" widget="radio" invisible="not category_internal"
+                                   readonly="state != 'draft' or origin != 'manual'"/>
+                            <field name="buyer_department_id" invisible="not category_internal or buyer_kind != 'department'"
+                                   required="category_internal and buyer_kind == 'department'"
+                                   readonly="state != 'draft' or origin != 'manual'" options="{'no_create': True}"/>
+                            <field name="buyer_project_id" invisible="not category_internal or buyer_kind != 'department'"
+                                   readonly="state != 'draft' or origin != 'manual'" options="{'no_create': True}"/>
+                            <field name="origin"/>
+                            <field name="adjusted" invisible="not adjusted"/>
+                            <field name="submitted_on" invisible="not submitted_on"/>
+                            <field name="confirmed_by_id" invisible="not confirmed_by_id"/>
+                            <field name="confirmed_on" invisible="not confirmed_on"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="1"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="can_confirm" invisible="1"/>
+                            <field name="is_executive" invisible="1"/>
+                            <field name="is_seller_manager" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Details" name="details" invisible="not detail_ids">
+                            <field name="detail_ids">
+                                <list>
+                                    <field name="employee_id"/>
+                                    <field name="hours" sum="Total"/>
+                                    <field name="amount" sum="Total" groups="tnq_base.group_executive"/>
+                                    <field name="currency_id" column_invisible="1"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="tnq_finance_revenue_entry_view_search" model="ir.ui.view">
+        <field name="name">tnq.finance.revenue.entry.search</field>
+        <field name="model">tnq.finance.revenue.entry</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="seller_department_id"/>
+                <field name="buyer_department_id"/>
+                <field name="project_id"/>
+                <field name="category_id"/>
+                <filter name="f_awaiting_me" string="Waiting for my confirmation" domain="[('tnq_awaiting_me', '=', True)]"/>
+                <separator/>
+                <filter name="f_draft" string="Draft" domain="[('state', '=', 'draft')]"/>
+                <filter name="f_to_confirm" string="Waiting for confirmation" domain="[('state', '=', 'to_confirm')]"/>
+                <filter name="f_rejected" string="Rejected" domain="[('state', '=', 'rejected')]"/>
+                <filter name="f_escalated" string="Escalated" domain="[('state', '=', 'to_confirm'), ('escalated_on', '!=', False)]"/>
+                <filter name="f_confirmed" string="Confirmed" domain="[('state', '=', 'confirmed')]"/>
+                <separator/>
+                <filter name="f_internal" string="Internal" domain="[('category_internal', '=', True)]"/>
+                <filter name="f_timesheet" string="Cross-department timesheets" domain="[('origin', '=', 'timesheet')]"/>
+                <separator/>
+                <filter name="f_month" string="Month" date="month"/>
+                <group>
+                    <filter name="g_seller" string="Seller department" context="{'group_by': 'seller_department_id'}"/>
+                    <filter name="g_buyer" string="Buyer department" context="{'group_by': 'buyer_department_id'}"/>
+                    <filter name="g_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="g_month" string="Month" context="{'group_by': 'month:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="tnq_finance_revenue_entry_action" model="ir.actions.act_window">
+        <field name="name">Internal and outside-project revenue</field>
+        <field name="res_model">tnq.finance.revenue.entry</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="tnq_finance_revenue_entry_view_search"/>
+        <field name="context">{'search_default_f_awaiting_me': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Record revenue outside customer invoices</p>
+            <p>Internal support, services sold to another unit or ad-hoc revenue. Internal entries are confirmed
+                by the manager of the buyer department; only confirmed entries count in the P&amp;L.</p>
+        </field>
+    </record>
+    <record id="tnq_finance_suspense_action" model="ir.actions.act_window">
+        <field name="name">Suspense items</field>
+        <field name="res_model">tnq.finance.revenue.entry</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('tnq_finance_suspense_view_list')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('tnq_finance_revenue_entry_view_form')})]"/>
+        <field name="search_view_id" ref="tnq_finance_revenue_entry_view_search"/>
+        <field name="domain">[('state', 'in', ('to_confirm', 'rejected'))]</field>
+        <field name="context">{'search_default_g_seller': 1, 'create': 0}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No suspense item</p>
+            <p>Internal amounts waiting for confirmation or rejected appear here until they are confirmed,
+                assigned to the buyer, written off or adjusted.</p>
+        </field>
+    </record>
+</odoo>

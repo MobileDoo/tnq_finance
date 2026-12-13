@@ -1,0 +1,43 @@
+{
+    'name': 'Management P&L',
+    'version': '20.0.1.0.0',
+    'category': 'Accounting/Accounting',
+    'summary': 'Monthly P&L by project and department with standard labor cost, '
+               'overhead allocation, bench, published periods and visibility-aware gray zones',
+    'author': 'TNQ',
+    'license': 'LGPL-3',
+    'images': ['static/description/banner.png'],
+    'depends': ['tnq_project_base', 'account', 'hr_expense'],
+    'data': [
+        'security/ir.access.csv',
+        'data/tnq_finance_bucket_data.xml',
+        'data/tnq_finance_revenue_category_data.xml',
+        'data/tnq_finance_dashboard_source_data.xml',
+        'data/ir_cron_data.xml',
+        'views/tnq_finance_bucket_views.xml',
+        'views/tnq_finance_rate_views.xml',
+        'views/tnq_finance_manual_cost_views.xml',
+        'views/tnq_finance_allocation_rule_views.xml',
+        'views/tnq_finance_pnl_line_views.xml',
+        'views/tnq_finance_period_views.xml',
+        'views/tnq_finance_revenue_category_views.xml',
+        'views/tnq_finance_charge_rule_views.xml',
+        'views/tnq_finance_revenue_entry_views.xml',
+        'views/tnq_finance_report_action.xml',
+        'views/hr_views.xml',
+        'views/project_views.xml',
+        'views/res_config_settings_views.xml',
+        'views/tnq_finance_menus.xml',
+        'report/tnq_finance_pnl_report.xml',
+    ],
+    'demo': [
+        'demo/tnq_finance_demo.xml',
+    ],
+    'assets': {
+        'web.assets_backend': [
+            'tnq_finance/static/src/pnl_report/**/*',
+        ],
+    },
+    'installable': True,
+    'application': False,
+}

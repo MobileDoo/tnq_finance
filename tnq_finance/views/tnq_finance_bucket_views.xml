@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_bucket_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.cost.bucket.list</field>
+        <field name="model">tnq.finance.cost.bucket</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="kind"/>
+                <field name="is_default"/>
+                <field name="leader_visibility"/>
+                <field name="manager_visibility"/>
+                <field name="account_ids" widget="many2many_tags" optional="show"/>
+                <field name="analytic_account_ids" widget="many2many_tags" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_bucket_view_form" model="ir.ui.view">
+        <field name="name">tnq.finance.cost.bucket.form</field>
+        <field name="model">tnq.finance.cost.bucket</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="e.g. Office &amp; admin"/></h1>
+                    </div>
+                    <group>
+                        <group string="Bucket">
+                            <field name="code"/>
+                            <field name="kind"/>
+                            <field name="is_default"/>
+                            <field name="sequence"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                        <group string="Visibility (executives always see detail)">
+                            <field name="leader_visibility" readonly="kind == 'labor_variance'"/>
+                            <field name="manager_visibility" readonly="kind == 'labor_variance'"/>
+                        </group>
+                    </group>
+                    <group string="Sources">
+                        <field name="account_ids" widget="many2many_tags" invisible="kind in ('direct_labor', 'bench')"/>
+                        <field name="analytic_account_ids" widget="many2many_tags" invisible="kind in ('direct_labor', 'bench', 'labor_variance')"/>
+                        <field name="allow_manual" invisible="kind in ('direct_labor', 'bench')"/>
+                    </group>
+                    <div class="text-muted" invisible="kind not in ('direct_labor', 'bench')">
+                        This bucket is computed from timesheets (or capacity) at standard hourly rates.
+                    </div>
+                    <field name="note" placeholder="What goes into this bucket"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="tnq_finance_bucket_action" model="ir.actions.act_window">
+        <field name="name">Cost buckets</field>
+        <field name="res_model">tnq.finance.cost.bucket</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'active_test': False}</field>
+    </record>
+</odoo>

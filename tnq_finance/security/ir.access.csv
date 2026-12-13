@@ -1,0 +1,29 @@
+id,name,model_id,group_id/id,operation,domain
+access_tnq_finance_bucket_exec,finance bucket executive,tnq.finance.cost.bucket,tnq_base.group_executive,crud,
+access_tnq_finance_grade_exec,finance grade executive,tnq.finance.grade,tnq_base.group_executive,crud,
+access_tnq_finance_grade_hr,finance grade hr read,tnq.finance.grade,hr.group_hr_user,r,
+access_tnq_finance_rate_exec,finance rate executive,tnq.finance.cost.rate,tnq_base.group_executive,crud,
+access_tnq_finance_manual_exec,finance manual cost executive,tnq.finance.manual.cost,tnq_base.group_executive,crud,
+access_tnq_finance_rule_exec,finance allocation rule executive,tnq.finance.allocation.rule,tnq_base.group_executive,crud,
+access_tnq_finance_rule_line_exec,finance allocation share executive,tnq.finance.allocation.rule.line,tnq_base.group_executive,crud,
+access_tnq_finance_period_leader,finance period published read,tnq.finance.period,tnq_base.group_leader,r,"[('state', '=', 'published')]"
+access_tnq_finance_period_exec,finance period executive,tnq.finance.period,tnq_base.group_executive,crud,
+access_tnq_finance_pnl_line_exec,finance pnl line executive read,tnq.finance.pnl.line,tnq_base.group_executive,r,
+restrict_tnq_finance_period_company,finance period company,tnq.finance.period,,crud,"[('company_id', 'in', company_ids)]"
+restrict_tnq_finance_pnl_line_company,finance pnl line company,tnq.finance.pnl.line,,crud,"[('company_id', 'in', company_ids)]"
+restrict_tnq_finance_manual_company,finance manual cost company,tnq.finance.manual.cost,,crud,"[('company_id', 'in', company_ids)]"
+restrict_tnq_finance_rate_company,finance rate company,tnq.finance.cost.rate,,crud,"[('company_id', 'in', company_ids)]"
+restrict_tnq_finance_rule_company,finance rule company,tnq.finance.allocation.rule,,crud,"[('company_id', 'in', company_ids)]"
+access_tnq_finance_revenue_category_exec,finance revenue category executive,tnq.finance.revenue.category,tnq_base.group_executive,crud,
+access_tnq_finance_revenue_category_manager,finance revenue category manager read,tnq.finance.revenue.category,tnq_base.group_manager,r,
+restrict_tnq_finance_revenue_category_company,finance revenue category company,tnq.finance.revenue.category,,crud,"[('company_id', 'in', company_ids + [False])]"
+access_tnq_finance_charge_rule_exec,finance charge rule executive,tnq.finance.charge.rule,tnq_base.group_executive,crud,
+access_tnq_finance_charge_rule_level_exec,finance charge rule level executive,tnq.finance.charge.rule.level,tnq_base.group_executive,crud,
+restrict_tnq_finance_charge_rule_company,finance charge rule company,tnq.finance.charge.rule,,crud,"[('company_id', 'in', company_ids)]"
+access_tnq_finance_revenue_entry_exec,finance revenue entry executive,tnq.finance.revenue.entry,tnq_base.group_executive,crud,
+access_tnq_finance_revenue_entry_manager,finance revenue entry manager scope,tnq.finance.revenue.entry,tnq_base.group_manager,crud,"[('tnq_in_my_scope', '=', True)]"
+access_tnq_finance_revenue_entry_detail_exec,finance revenue entry detail executive,tnq.finance.revenue.entry.detail,tnq_base.group_executive,crud,
+access_tnq_finance_revenue_entry_detail_manager,finance revenue entry detail manager scope,tnq.finance.revenue.entry.detail,tnq_base.group_manager,r,"[('entry_id.tnq_in_my_scope', '=', True)]"
+restrict_tnq_finance_revenue_entry_company,finance revenue entry company,tnq.finance.revenue.entry,,crud,"[('company_id', 'in', company_ids)]"
+access_tnq_finance_revenue_entry_wizard_exec,finance revenue entry wizard executive,tnq.finance.revenue.entry.wizard,tnq_base.group_executive,crud,
+access_tnq_finance_revenue_entry_wizard_manager,finance revenue entry wizard manager,tnq.finance.revenue.entry.wizard,tnq_base.group_manager,crud,

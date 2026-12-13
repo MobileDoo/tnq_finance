@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_employee_view_form_tnq_finance" model="ir.ui.view">
+        <field name="name">hr.employee.form.tnq.finance</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='work']/field[@name='job_title']" position="after">
+                <field name="tnq_finance_grade_id" groups="tnq_base.group_executive,hr.group_hr_user"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="hr_department_view_form_tnq_finance" model="ir.ui.view">
+        <field name="name">hr.department.form.tnq.finance</field>
+        <field name="model">hr.department</field>
+        <field name="inherit_id" ref="hr.view_department_form"/>
+        <field name="arch" type="xml">
+            <field name="manager_id" position="after">
+                <field name="tnq_finance_delivery"/>
+                <field name="tnq_finance_mode" groups="tnq_base.group_executive"
+                       placeholder="Inherited from the parent department"/>
+                <field name="tnq_finance_transfer_markup" groups="tnq_base.group_executive"
+                       invisible="tnq_finance_mode == 'managed'"/>
+            </field>
+        </field>
+    </record>
+    <record id="hr_department_view_list_tnq_finance" model="ir.ui.view">
+        <field name="name">hr.department.list.tnq.finance</field>
+        <field name="model">hr.department</field>
+        <field name="inherit_id" ref="hr.view_department_tree"/>
+        <field name="arch" type="xml">
+            <field name="manager_id" position="after">
+                <field name="tnq_finance_mode" optional="show" groups="tnq_base.group_executive"/>
+            </field>
+        </field>
+    </record>
+</odoo>

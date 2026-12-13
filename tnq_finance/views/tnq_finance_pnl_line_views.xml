@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_pnl_line_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.pnl.line.list</field>
+        <field name="model">tnq.finance.pnl.line</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="department_id"/>
+                <field name="project_id"/>
+                <field name="line_type"/>
+                <field name="bucket_id"/>
+                <field name="label"/>
+                <field name="source" optional="show"/>
+                <field name="allocated" optional="show"/>
+                <field name="alloc_basis" optional="hide"/>
+                <field name="hours" sum="Hours" optional="show"/>
+                <field name="amount" sum="Amount"/>
+                <field name="currency_id" column_invisible="1"/>
+                <button name="action_open_sources" type="object" string="Sources" icon="fa-search"
+                        invisible="source not in ('invoice', 'journal', 'manual', 'timesheet')"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_pnl_line_view_pivot" model="ir.ui.view">
+        <field name="name">tnq.finance.pnl.line.pivot</field>
+        <field name="model">tnq.finance.pnl.line</field>
+        <field name="arch" type="xml">
+            <pivot string="P&amp;L analysis">
+                <field name="bucket_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="tnq_finance_pnl_line_view_graph" model="ir.ui.view">
+        <field name="name">tnq.finance.pnl.line.graph</field>
+        <field name="model">tnq.finance.pnl.line</field>
+        <field name="arch" type="xml">
+            <graph string="P&amp;L analysis" type="bar" stacked="1">
+                <field name="date" interval="month"/>
+                <field name="line_type"/>
+                <field name="amount" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    <record id="tnq_finance_pnl_line_view_search" model="ir.ui.view">
+        <field name="name">tnq.finance.pnl.line.search</field>
+        <field name="model">tnq.finance.pnl.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="project_id"/>
+                <field name="department_id"/>
+                <field name="bucket_id"/>
+                <field name="period_id"/>
+                <field name="label"/>
+                <filter name="f_revenue" string="Revenue" domain="[('line_type', '=', 'revenue')]"/>
+                <filter name="f_cost" string="Costs" domain="[('line_type', '=', 'cost')]"/>
+                <separator/>
+                <filter name="f_published" string="Published" domain="[('state', '=', 'published')]"/>
+                <filter name="f_allocated" string="Allocated" domain="[('allocated', '=', True)]"/>
+                <filter name="f_date" string="Month" date="date"/>
+                <group>
+                    <filter name="g_bucket" string="Bucket" context="{'group_by': 'bucket_id'}"/>
+                    <filter name="g_project" string="Project" context="{'group_by': 'project_id'}"/>
+                    <filter name="g_department" string="Department" context="{'group_by': 'department_id'}"/>
+                    <filter name="g_month" string="Month" context="{'group_by': 'date:month'}"/>
+                    <filter name="g_type" string="Type" context="{'group_by': 'line_type'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="tnq_finance_pnl_line_action" model="ir.actions.act_window">
+        <field name="name">P&amp;L analysis</field>
+        <field name="res_model">tnq.finance.pnl.line</field>
+        <field name="view_mode">pivot,list,graph</field>
+        <field name="domain">[('line_type', '!=', 'info')]</field>
+    </record>
+</odoo>

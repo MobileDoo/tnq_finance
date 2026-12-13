@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Departments, employees, grades, rates, projects (with analytic accounts), timesheets,
+         customer invoices, a vendor bill, manual costs, allocation rules and two computed + published periods. -->
+    <function model="tnq.finance.period" name="_tnq_finance_load_demo"/>
+</odoo>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="src_finance_revenue_by_month" model="tnq.dashboard.source">
+        <field name="name">Revenue by month</field>
+        <field name="code">finance.revenue_by_month</field>
+        <field name="category">Finance</field>
+        <field name="description">Revenue and contribution margin (GM2) of published periods in your scope.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_revenue_by_month</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_gm_by_project" model="tnq.dashboard.source">
+        <field name="name">Gross margin % by project</field>
+        <field name="code">finance.gm_pct_by_project</field>
+        <field name="category">Finance</field>
+        <field name="description">GM1 % and GM2 % of the projects in your scope (lowest first).</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_gm_by_project</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">percent</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_loss_projects" model="tnq.dashboard.source">
+        <field name="name">Loss-making projects</field>
+        <field name="code">finance.loss_projects</field>
+        <field name="category">Finance</field>
+        <field name="description">Projects with a negative contribution margin (GM2).</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_loss_projects</field>
+        <field name="payload_type">table</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_cost_structure" model="tnq.dashboard.source">
+        <field name="name">Cost structure</field>
+        <field name="code">finance.cost_structure</field>
+        <field name="category">Finance</field>
+        <field name="description">Costs by bucket, grouped according to your visibility level.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_cost_structure</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_revenue_per_head" model="tnq.dashboard.source">
+        <field name="name">Revenue per head</field>
+        <field name="code">finance.revenue_per_head</field>
+        <field name="category">Finance</field>
+        <field name="description">Revenue divided by the average headcount, compared with the previous period.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_revenue_per_head</field>
+        <field name="payload_type">number</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_revenue_by_category" model="tnq.dashboard.source">
+        <field name="name">Revenue by category</field>
+        <field name="code">finance.revenue_by_category</field>
+        <field name="category">Finance</field>
+        <field name="description">Confirmed revenue of your scope by revenue category (projects, internal support, sales to other units, ad-hoc).</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_revenue_by_category</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_charges_by_item" model="tnq.dashboard.source">
+        <field name="name">Internal charges by item</field>
+        <field name="code">finance.charges_by_item</field>
+        <field name="category">Finance</field>
+        <field name="description">Internal charges paid to the company by your autonomous departments, per charge. At company scope internal charges are eliminated (the chart is empty): use a department filter.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_charges_by_item</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_unit_result_by_month" model="tnq.dashboard.source">
+        <field name="name">Unit result by month</field>
+        <field name="code">finance.unit_result_by_month</field>
+        <field name="category">Finance</field>
+        <field name="description">Revenue, internal charges and unit result of published periods in your scope.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_unit_result_by_month</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_finance_pending_items" model="tnq.dashboard.source">
+        <field name="name">Suspense items</field>
+        <field name="code">finance.pending_items</field>
+        <field name="category">Finance</field>
+        <field name="description">Internal amounts waiting for confirmation or rejected, with the number of days pending.</field>
+        <field name="source_type">method</field>
+        <field name="res_model">tnq.finance.report</field>
+        <field name="method_name">_tnq_dash_pending_items</field>
+        <field name="payload_type">table</field>
+        <field name="value_format">currency</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_manager'))]"/>
+    </record>
+</odoo>

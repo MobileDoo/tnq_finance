@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_manual_cost_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.manual.cost.list</field>
+        <field name="model">tnq.finance.manual.cost</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="month"/>
+                <field name="bucket_id"/>
+                <field name="department_id" readonly="bucket_kind == 'labor_variance'"/>
+                <field name="project_id" readonly="bucket_kind == 'labor_variance'"/>
+                <field name="amount" sum="Total"/>
+                <field name="note"/>
+                <field name="bucket_kind" column_invisible="1"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_manual_cost_view_form" model="ir.ui.view">
+        <field name="name">tnq.finance.manual.cost.form</field>
+        <field name="model">tnq.finance.manual.cost</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="month"/>
+                            <field name="bucket_id"/>
+                            <field name="bucket_kind" invisible="1"/>
+                            <field name="amount"/>
+                        </group>
+                        <group>
+                            <field name="department_id" readonly="bucket_kind == 'labor_variance'"/>
+                            <field name="project_id" readonly="bucket_kind == 'labor_variance'"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="note" placeholder="e.g. Delivery payroll (real), office rent"/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="tnq_finance_manual_cost_view_search" model="ir.ui.view">
+        <field name="name">tnq.finance.manual.cost.search</field>
+        <field name="model">tnq.finance.manual.cost</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="bucket_id"/>
+                <field name="department_id"/>
+                <field name="project_id"/>
+                <field name="note"/>
+                <filter name="f_month" string="Month" date="month"/>
+                <group>
+                    <filter name="g_month" string="Month" context="{'group_by': 'month:month'}"/>
+                    <filter name="g_bucket" string="Bucket" context="{'group_by': 'bucket_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="tnq_finance_manual_cost_action" model="ir.actions.act_window">
+        <field name="name">Manual costs</field>
+        <field name="res_model">tnq.finance.manual.cost</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Enter costs recorded outside Odoo</p>
+            <p>For example the real payroll total of delivery staff (bucket "Labor cost variance"), payroll of overhead teams, bonuses or insurance.</p>
+        </field>
+    </record>
+</odoo>

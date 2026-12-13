@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_tnq_finance" model="ir.ui.view">
+        <field name="name">res.config.settings.form.tnq.finance</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Optimize Finance" string="Optimize Finance" name="tnq_finance"
+                     groups="tnq_base.group_executive">
+                    <block title="Revenue" name="tnq_finance_revenue">
+                        <setting id="tnq_finance_accrual_setting" company_dependent="1"
+                                 help="Add accrued revenue for billable T&amp;M / ODC hours not invoiced yet (hours x hourly sale rate).">
+                            <field name="tnq_finance_accrual"/>
+                            <div class="content-group" invisible="not tnq_finance_accrual">
+                                <div class="mt8">
+                                    <label for="tnq_finance_sale_rate" class="o_light_label"/>
+                                    <field name="tnq_finance_sale_rate" class="oe_inline"/>
+                                </div>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Costs and confidentiality" name="tnq_finance_costs">
+                        <setting id="tnq_finance_bench_setting" string="Bench cost basis" company_dependent="1"
+                                 help="How the cost of unbilled delivery staff is measured.">
+                            <field name="tnq_finance_bench_mode" widget="radio"/>
+                        </setting>
+                        <setting id="tnq_finance_transfer_markup_setting" string="Internal transfer markup"
+                                 company_dependent="1"
+                                 help="Markup added to the standard cost of staff working for another autonomous unit (internal sales). Departments can override it.">
+                            <field name="tnq_finance_transfer_markup"/>
+                        </setting>
+                        <setting id="tnq_finance_confirm_days_setting" string="Suspense items" company_dependent="1"
+                                 help="Days the buyer has to confirm an internal sale. Unconfirmed entries are then escalated to an executive.">
+                            <field name="tnq_finance_confirm_days"/>
+                        </setting>
+                        <setting id="tnq_finance_min_team_setting" string="Small-team guard" company_dependent="1"
+                                 help="Leaders and managers do not see labor detail for projects or departments with fewer people than this.">
+                            <field name="tnq_finance_min_team_size"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+    <record id="tnq_finance_settings_action" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'tnq_finance'}</field>
+    </record>
+</odoo>

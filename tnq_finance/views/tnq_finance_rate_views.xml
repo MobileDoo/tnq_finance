@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tnq_finance_rate_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.cost.rate.list</field>
+        <field name="model">tnq.finance.cost.rate</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="job_id"/>
+                <field name="grade_id"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+                <field name="hourly_cost"/>
+                <field name="loaded_factor"/>
+                <field name="standard_cost" sum="0"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_rate_view_search" model="ir.ui.view">
+        <field name="name">tnq.finance.cost.rate.search</field>
+        <field name="model">tnq.finance.cost.rate</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="job_id"/>
+                <field name="grade_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="g_job" string="Job position" context="{'group_by': 'job_id'}"/>
+                    <filter name="g_grade" string="Grade" context="{'group_by': 'grade_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="tnq_finance_rate_action" model="ir.actions.act_window">
+        <field name="name">Standard cost rates</field>
+        <field name="res_model">tnq.finance.cost.rate</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Define standard hourly costs</p>
+            <p>Direct labor and bench are valued with these blended rates per job position and/or grade, never with real salaries.</p>
+        </field>
+    </record>
+    <record id="tnq_finance_grade_view_list" model="ir.ui.view">
+        <field name="name">tnq.finance.grade.list</field>
+        <field name="model">tnq.finance.grade</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+    <record id="tnq_finance_grade_action" model="ir.actions.act_window">
+        <field name="name">Cost grades</field>
+        <field name="res_model">tnq.finance.grade</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

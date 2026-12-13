@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="project_project_view_form_tnq_finance" model="ir.ui.view">
+        <field name="name">project.project.form.tnq.finance</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="tnq_project_base.project_project_view_form_opt"/>
+        <field name="arch" type="xml">
+            <field name="engagement_type" position="after">
+                <field name="tnq_finance_sale_rate" groups="tnq_base.group_executive"
+                       invisible="engagement_type not in ('tm', 'odc')"/>
+            </field>
+        </field>
+    </record>
+</odoo>

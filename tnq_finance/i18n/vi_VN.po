@@ -1,0 +1,3469 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 02:23+0000\n"
+"PO-Revision-Date: 2026-12-06 02:23+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__percent
+msgid "% of revenue"
+msgstr "% doanh thu"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "%(basis)s × %(days)s/%(total)s days"
+msgstr "%(basis)s × %(days)s/%(total)s ngày"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(buyer)s has not confirmed: %(entry)s. Confirm, adjust or follow up."
+msgstr ""
+"%(buyer)s chưa xác nhận: %(entry)s. Hãy xác nhận, điều chỉnh hoặc đôn đốc."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(seller)s asks you to confirm: %(entry)s"
+msgstr "%(seller)s đề nghị bạn xác nhận: %(entry)s"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(seller)s staff on %(project)s"
+msgstr "Nhân sự %(seller)s làm cho %(project)s"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "%s (allocated)"
+msgstr "%s (phân bổ)"
+
+#. module: tnq_finance
+#: model:ir.actions.report,print_report_name:tnq_finance.action_report_pnl_monthly
+msgid "'P&L %s' % object.name"
+msgstr "'P&L %s' % object.name"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(not published)"
+msgstr "(chưa công bố)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(provisional)"
+msgstr "(tạm tính)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(shown, not counted)"
+msgstr "(hiển thị, không tính)"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "(small team: direct costs merged)"
+msgstr "(nhóm nhỏ: đã gộp chi phí trực tiếp)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ", compared with"
+msgstr ", so với"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid ""
+".\n"
+"                            Bench and monthly internal charges only cover the days elapsed."
+msgstr ""
+".\n"
+"                            Bench và phí nộp công ty theo tháng chỉ tính cho số ngày đã qua."
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ""
+".\n"
+"                            Direct labor = hours × standard rates (not salaries). Click a line for the cost breakdown."
+msgstr ""
+".\n"
+"                            Chi phí nhân sự trực tiếp = số giờ × đơn giá chuẩn (không phải lương). Nhấp vào một dòng để xem chi tiết chi phí."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__max_amount
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__min_amount
+msgid "0: none."
+msgstr "0: không áp dụng."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<em>Internal charges</em>"
+msgstr "<em>Phí nộp công ty</em>"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<em>Revenue by category</em>"
+msgstr "<em>Thu theo danh mục</em>"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "<strong>Net result after labor variance:</strong>"
+msgstr "<strong>Kết quả ròng sau chênh lệch chi phí nhân sự:</strong>"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "<strong>Rejected:</strong>"
+msgstr "<strong>Bị từ chối:</strong>"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<strong>Suspense items</strong> (shown, not counted)"
+msgstr "<strong>Khoản treo</strong> (hiển thị, không tính)"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<strong>Unit result</strong>"
+msgstr "<strong>Kết quả bộ phận</strong>"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid ""
+"A rule naming departments overrides the generic rule with the same name for those departments.\n"
+"                        Charges are prices set by the company, not the real cost of the shared services."
+msgstr ""
+"Quy tắc ghi đích danh phòng ban sẽ thay thế quy tắc chung cùng tên đối với các phòng ban đó.\n"
+"                        Phí nộp công ty là giá do công ty đặt, không phải chi phí thật của dịch vụ chung."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__account_id
+msgid "Account"
+msgstr "Tài khoản"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__account_ids
+msgid "Accounts"
+msgstr "Tài khoản"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_accrual
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_accrual
+msgid "Accrue unbilled T&M revenue"
+msgstr "Ghi nhận doanh thu dồn tích T&M chưa xuất hóa đơn"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__accrual
+msgid "Accrued revenue"
+msgstr "Doanh thu dồn tích"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Accrued unbilled T&M revenue"
+msgstr "Doanh thu dồn tích T&M chưa xuất hóa đơn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_needaction
+msgid "Action Needed"
+msgstr "Cần xử lý"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__active
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_ids
+msgid "Activities"
+msgstr "Hoạt động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Trang trí ngoại lệ hoạt động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_plans_ids
+msgid "Activity Plans"
+msgstr "Kế hoạch hoạt động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Add accrued revenue for billable T&M / ODC hours not invoiced yet (hours x "
+"hourly sale rate)."
+msgstr ""
+"Cộng doanh thu dồn tích cho giờ T&M / ODC tính phí chưa xuất hóa đơn (số giờ"
+" x đơn giá bán theo giờ)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_accrual
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_accrual
+msgid ""
+"Add accrued revenue for billable hours of Time & Material / ODC projects "
+"that are not invoiced yet (hours x hourly sale rate)."
+msgstr ""
+"Cộng doanh thu dồn tích cho giờ tính phí của dự án Theo giờ công (T&M) / ODC"
+" chưa xuất hóa đơn (số giờ x đơn giá bán theo giờ)."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Adjust"
+msgstr "Điều chỉnh"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Adjust and send again"
+msgstr "Điều chỉnh và gửi lại"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry_wizard__mode__adjust
+msgid "Adjust the amount"
+msgstr "Điều chỉnh số tiền"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__adjusted
+msgid "Adjusted"
+msgstr "Đã điều chỉnh"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__allocated
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Allocated"
+msgstr "Đã phân bổ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__alloc_basis
+msgid "Allocation basis"
+msgstr "Cơ sở phân bổ"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_rule_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_rule
+msgid "Allocation rules"
+msgstr "Quy tắc phân bổ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__amount
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Amount"
+msgstr "Số tiền"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Amount adjusted by %(user)s from %(old)s to %(new)s and sent again for "
+"confirmation."
+msgstr ""
+"%(user)s đã điều chỉnh số tiền từ %(old)s thành %(new)s và gửi lại để xác "
+"nhận."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__amount
+msgid "Amount only (one row)"
+msgstr "Chỉ tổng (một dòng)"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__adjusted
+msgid "Amount set by an executive: recomputing the period keeps it."
+msgstr "Số tiền do ban điều hành đặt: tính lại kỳ vẫn giữ nguyên."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__level_line_ids
+msgid "Amounts per grade"
+msgstr "Đơn giá theo bậc"
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_analysis
+msgid "Analysis"
+msgstr "Phân tích"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__analytic_account_ids
+msgid "Analytic accounts"
+msgstr "Tài khoản phân tích"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__month
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__month
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__date
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__month
+msgid "Any day of the month; stored as the first day."
+msgstr "Ngày bất kỳ trong tháng; được lưu thành ngày đầu tháng."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Archived"
+msgstr "Đã lưu trữ"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Assign to the buyer"
+msgstr "Gán cho phòng thuê"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Assigned to the buyer by %s."
+msgstr "%s đã gán khoản này cho phòng thuê."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số tệp đính kèm"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__hr_department__tnq_finance_mode__autonomous
+msgid "Autonomous"
+msgstr "Tự chủ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__basis
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_search
+msgid "Basis"
+msgstr "Cách tính"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__bench
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_bench
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Bench"
+msgstr "Bench"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_bench_mode
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_bench_mode
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Bench cost basis"
+msgstr "Cơ sở tính chi phí bench"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__hours
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__hours
+msgid "Billable hours"
+msgstr "Giờ tính phí"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_management
+msgid ""
+"Board and management costs (small group: never itemized below executive "
+"level)."
+msgstr ""
+"Chi phí hội đồng quản trị và ban lãnh đạo (nhóm nhỏ: không bao giờ hiển thị "
+"chi tiết dưới cấp Ban điều hành)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Bucket"
+msgstr "Nhóm chi phí"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_sales
+msgid "Business development, pre-sales, marketing."
+msgstr "Phát triển kinh doanh, presales, marketing."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Buyer"
+msgstr "Bên mua"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_kind
+msgid "Buyer Kind"
+msgstr "Loại bên mua"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_department_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Buyer department"
+msgstr "Phòng ban mua"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_project_id
+msgid "Buyer project"
+msgstr "Dự án mua"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Calculation"
+msgstr "Cách tính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__can_confirm
+msgid "Can Confirm"
+msgstr "Được xác nhận"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Cancel"
+msgstr "Hủy"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__res_company__tnq_finance_bench_mode__capacity
+msgid "Capacity minus billable hours"
+msgstr "Công suất trừ giờ tính phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_bench_mode
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_bench_mode
+msgid ""
+"Capacity: for delivery staff, (working-calendar hours - billable hours) x standard rate.\n"
+"Timesheet: only hours logged on internal / non-billable projects x standard rate."
+msgstr ""
+"Công suất: với nhân sự triển khai, (giờ theo lịch làm việc - giờ tính phí) x đơn giá chuẩn.\n"
+"Timesheet: chỉ tính giờ ghi vào dự án nội bộ / không tính phí x đơn giá chuẩn."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__carried_from_month
+msgid "Carried from"
+msgstr "Chuyển từ kỳ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__charge_rule_id
+msgid "Charge rule"
+msgstr "Quy tắc phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__chargeable
+msgid "Chargeable"
+msgstr "Tính phí"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Chargeable categories"
+msgstr "Danh mục tính phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__code
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__code
+msgid "Code"
+msgstr "Mã"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_res_company
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__buyer_kind__company
+msgid "Company (shared services)"
+msgstr "Công ty (Khối dịch vụ chung)"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_company
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_company
+msgid "Company P&L"
+msgstr "P&L công ty"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__basis
+msgid "Company → departments basis"
+msgstr "Cơ sở phân bổ công ty → phòng ban"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Compute"
+msgstr "Tính"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_period_action
+msgid ""
+"Compute the P&amp;L snapshot, review it, then publish it: leaders and "
+"managers only see published periods."
+msgstr ""
+"Tính snapshot P&amp;L, rà soát, rồi công bố: trưởng nhóm và quản lý chỉ xem "
+"được các kỳ đã công bố."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__computed
+msgid "Computed"
+msgstr "Đã tính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__computed_by_id
+msgid "Computed By"
+msgstr "Người tính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__computed_on
+msgid "Computed On"
+msgstr "Thời điểm tính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__is_partial
+msgid "Computed before the end of the month: provisional figures."
+msgstr "Tính trước khi hết tháng: số liệu tạm tính."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_res_config_settings
+msgid "Config Settings"
+msgstr "Cài đặt cấu hình"
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_config
+msgid "Configuration"
+msgstr "Cấu hình"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Confirm the revenue entry"
+msgstr "Xác nhận khoản thu"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_confirm_days
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_confirm_days
+msgid "Confirmation deadline (days)"
+msgstr "Hạn xác nhận (ngày)"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__confirmed
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Confirmed"
+msgstr "Đã xác nhận"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__confirmed_by_id
+msgid "Confirmed By"
+msgstr "Người xác nhận"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__confirmed_on
+msgid "Confirmed On"
+msgstr "Ngày xác nhận"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Confirmed by %s."
+msgstr "Đã được %s xác nhận."
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_by_category
+msgid ""
+"Confirmed revenue of your scope by revenue category (projects, internal "
+"support, sales to other units, ad-hoc)."
+msgstr ""
+"Doanh thu đã xác nhận trong phạm vi của bạn theo danh mục thu (dự án, hỗ trợ"
+" nội bộ, bán cho bộ phận khác, ngoài dự án)."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Confirmed revenue of your scope by revenue category; internal revenue is "
+"eliminated at company level."
+msgstr ""
+"Doanh thu đã xác nhận trong phạm vi của bạn theo danh mục thu; thu nội bộ "
+"được loại trừ ở cấp công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__cost
+msgid "Cost"
+msgstr "Chi phí"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_allocation_rule_line
+msgid "Cost allocation fixed share"
+msgstr "Tỷ lệ cố định của phân bổ chi phí"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_allocation_rule
+msgid "Cost allocation rule"
+msgstr "Quy tắc phân bổ chi phí"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_bucket_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_bucket
+msgid "Cost buckets"
+msgstr "Nhóm chi phí"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_grade
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__tnq_finance_grade_id
+msgid "Cost grade"
+msgstr "Bậc chi phí"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_grade_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_grade
+msgid "Cost grades"
+msgstr "Bậc chi phí"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_cost_structure
+msgid "Cost structure"
+msgstr "Cơ cấu chi phí"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Costs"
+msgstr "Chi phí"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Costs and confidentiality"
+msgstr "Chi phí và bảo mật"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_cost_structure
+msgid "Costs by bucket, grouped according to your visibility level."
+msgstr "Chi phí theo nhóm, được gộp theo mức hiển thị của bạn."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Costs grouped according to your visibility level; hidden costs are not "
+"shown."
+msgstr ""
+"Chi phí được gộp theo mức hiển thị của bạn; chi phí ẩn không được hiển thị."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Count the entry as confirmed by the buyer department?"
+msgstr "Coi khoản này như đã được phòng thuê xác nhận?"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__chargeable
+msgid "Counted by the percentage internal charges."
+msgstr "Được tính vào cơ sở của các khoản phí theo % doanh thu."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_period_action
+msgid "Create the monthly closing period"
+msgstr "Tạo kỳ khóa sổ hàng tháng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__cross
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__origin__timesheet
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Cross-department timesheets"
+msgstr "Timesheet làm chéo phòng ban"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__currency_id
+msgid "Currency"
+msgstr "Tiền tệ"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__invoice
+msgid "Customer invoices"
+msgstr "Hóa đơn khách hàng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__as_of
+msgid ""
+"Cut-off date of the last computation: the last day of the month, or the "
+"computation day when the month was not over yet."
+msgstr ""
+"Ngày chốt số liệu của lần tính gần nhất: ngày cuối tháng, hoặc ngày tính nếu"
+" tháng chưa kết thúc."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__date_from
+msgid "Date From"
+msgstr "Từ ngày"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__date_to
+msgid "Date To"
+msgstr "Đến ngày"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__days_pending
+msgid "Days Pending"
+msgstr "Số ngày treo"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Days pending"
+msgstr "Số ngày treo"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Days the buyer has to confirm an internal sale. Unconfirmed entries are then"
+" escalated to an executive."
+msgstr ""
+"Số ngày bên mua có để xác nhận một khoản bán nội bộ. Quá hạn chưa xác nhận "
+"thì khoản đó được chuyển lên ban điều hành."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_confirm_days
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_confirm_days
+msgid ""
+"Days the buyer has to confirm or reject a revenue entry. After that the "
+"entry is escalated to an executive; rejected entries go to an executive at "
+"once."
+msgstr ""
+"Số ngày bên mua có để xác nhận hoặc từ chối một khoản thu. Quá hạn thì khoản"
+" đó được chuyển lên ban điều hành; khoản bị từ chối được chuyển lên ngay."
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_charge_default
+msgid ""
+"Default bucket of internal charges paid by autonomous departments to the "
+"company."
+msgstr "Nhóm mặc định của các khoản phí mà phòng ban tự chủ nộp cho công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__is_default
+msgid "Default for its kind"
+msgstr "Mặc định cho loại này"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_sale_rate
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_sale_rate
+msgid "Default hourly sale rate"
+msgstr "Đơn giá bán theo giờ mặc định"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_transfer_markup
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_transfer_markup
+msgid "Default markup on internal sales between units."
+msgstr "Hệ số chênh giá mặc định khi bán dịch vụ nội bộ giữa các bộ phận."
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_other
+msgid ""
+"Default overhead bucket: unclassified expenses and lumped gray-zone buckets."
+msgstr ""
+"Nhóm chi phí vận hành mặc định: các khoản chi chưa phân loại và các nhóm "
+"vùng xám bị gộp."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rule_action
+msgid "Define how overhead is spread"
+msgstr "Thiết lập cách phân bổ chi phí vận hành"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rate_action
+msgid "Define standard hourly costs"
+msgstr "Thiết lập chi phí chuẩn mỗi giờ"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_charge_rule_action
+msgid "Define the internal charges of autonomous departments"
+msgstr "Khai báo các khoản phí nộp công ty của phòng ban tự chủ"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_category_action
+msgid "Define the revenue categories"
+msgstr "Khai báo các danh mục thu"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_delivery
+msgid "Delivery unit (bench)"
+msgstr "Đơn vị triển khai (bench)"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_hr_department
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__department_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__department_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__department_id
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__buyer_kind__department
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Department"
+msgstr "Phòng ban"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__project_basis
+msgid "Department → projects basis"
+msgstr "Cơ sở phân bổ phòng ban → dự án"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__department_ids
+msgid "Departments"
+msgstr "Phòng ban"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__name
+msgid "Description"
+msgstr "Mô tả"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__detail
+msgid "Detail (rows and sources)"
+msgstr "Chi tiết (các dòng và nguồn)"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__detail_ids
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Details"
+msgstr "Chi tiết"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Direct"
+msgstr "Trực tiếp"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_bucket.py:0
+msgid ""
+"Direct cost buckets can only be shown in detail or as an amount: merging "
+"them into overhead would change the gross margin (GM1)."
+msgstr ""
+"Nhóm chi phí trực tiếp chỉ được hiển thị chi tiết hoặc chỉ tổng: gộp vào chi"
+" phí vận hành sẽ làm thay đổi lãi gộp (GM1)."
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Direct costs"
+msgstr "Chi phí trực tiếp"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_direct_labor
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Direct labor"
+msgstr "Chi phí nhân sự trực tiếp"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__direct_labor
+msgid "Direct labor (standard rate)"
+msgstr "Chi phí nhân sự trực tiếp (đơn giá chuẩn)"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_manual_cost.py:0
+msgid ""
+"Direct labor and bench are computed from timesheets at standard rates; enter"
+" real payroll in the labor cost variance bucket instead."
+msgstr ""
+"Chi phí nhân sự trực tiếp và bench được tính từ timesheet theo đơn giá "
+"chuẩn; hãy nhập lương thực tế vào nhóm chênh lệch chi phí nhân sự."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rate_action
+msgid ""
+"Direct labor and bench are valued with these blended rates per job position "
+"and/or grade, never with real salaries."
+msgstr ""
+"Chi phí nhân sự trực tiếp và bench được định giá theo các đơn giá bình quân "
+"này theo vị trí công việc và/hoặc bậc, không bao giờ theo lương thực tế."
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Direct other"
+msgstr "Chi phí trực tiếp khác"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_report__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_report_tnq_finance_report_pnl_monthly__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__draft
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__draft
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Draft"
+msgstr "Nháp"
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_charge_rule_level_rule_grade_uniq
+msgid "Each grade can appear once per charge rule."
+msgstr "Mỗi bậc chỉ xuất hiện một lần trong một quy tắc phí."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_hr_employee
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__employee_id
+msgid "Employee"
+msgstr "Nhân viên"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_delivery
+msgid ""
+"Employees of this department (and its sub-departments) are delivery staff: "
+"their unbilled capacity is counted as bench cost when the bench basis is "
+"'Capacity minus billable hours'."
+msgstr ""
+"Nhân viên của phòng ban này (và các phòng ban con) là nhân sự triển khai: "
+"công suất chưa tính phí của họ được tính vào chi phí bench khi cơ sở tính "
+"bench là 'Công suất trừ giờ tính phí'."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__department_ids
+msgid ""
+"Empty: every autonomous unit. A rule naming a department applies to the "
+"autonomous units at or below it; among rules with the same name the most "
+"specific one wins."
+msgstr ""
+"Để trống: mọi bộ phận tự chủ. Quy tắc chỉ định một phòng ban áp dụng cho các"
+" bộ phận tự chủ là phòng đó hoặc nằm dưới nó; giữa các quy tắc cùng tên, quy"
+" tắc cụ thể nhất được dùng."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_allocation_rule__department_ids
+msgid "Empty: every department with a non-zero basis."
+msgstr "Để trống: mọi phòng ban có cơ sở phân bổ khác 0."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_mode
+msgid "Empty: inherit from the parent department (root default: managed)."
+msgstr ""
+"Để trống: kế thừa từ phòng ban cha (mặc định ở cấp gốc: Công ty quản lý)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_rate__date_to
+msgid "Empty: open-ended."
+msgstr "Để trống: không giới hạn thời hạn."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__company_id
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__company_id
+msgid "Empty: shared by all companies."
+msgstr "Để trống: dùng chung cho mọi công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__date_to
+msgid "End date"
+msgstr "Ngày kết thúc"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_manual_cost_action
+msgid "Enter costs recorded outside Odoo"
+msgstr "Nhập các chi phí ghi nhận ngoài Odoo"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__entry_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__entry_id
+msgid "Entry"
+msgstr "Khoản thu"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Escalated"
+msgstr "Đã chuyển cấp"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__escalated_on
+msgid "Escalated On"
+msgstr "Chuyển cấp lúc"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Escalated to the executives on"
+msgstr "Đã chuyển lên ban điều hành lúc"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Every autonomous department"
+msgstr "Mọi phòng ban tự chủ"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_travel
+msgid ""
+"Expenses and other direct costs of a project (default bucket for project-"
+"tagged costs)."
+msgstr ""
+"Khoản chi tiêu và các chi phí trực tiếp khác của dự án (nhóm mặc định cho "
+"chi phí gắn dự án)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__as_of
+msgid "Figures up to"
+msgstr "Số liệu đến ngày"
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_charges_by_item
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_cost_structure
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_gm_by_project
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_loss_projects
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_pending_items
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_by_category
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_by_month
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_per_head
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_unit_result_by_month
+msgid "Finance"
+msgstr "Tài chính"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_period
+msgid "Finance closing period"
+msgstr "Kỳ khóa sổ tài chính"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_cost_bucket
+msgid "Finance cost bucket"
+msgstr "Nhóm chi phí tài chính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_mode
+msgid "Finance mode"
+msgstr "Chế độ tài chính"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Finance reports are available to leaders, managers and executives."
+msgstr "Báo cáo tài chính dành cho trưởng nhóm, quản lý và Ban điều hành."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_category
+msgid "Finance revenue category"
+msgstr "Danh mục thu tài chính"
+
+#. module: tnq_finance
+#: model:ir.actions.server,name:tnq_finance.ir_cron_escalate_suspense_ir_actions_server
+msgid "Finance: escalate unconfirmed revenue entries"
+msgstr "Tài chính: chuyển cấp các khoản thu quá hạn xác nhận"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "Fixed"
+msgstr "Cố định"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__fixed
+msgid "Fixed amount"
+msgstr "Số tiền cố định"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__fixed
+msgid "Fixed percentage"
+msgstr "Tỷ lệ cố định"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__line_ids
+msgid "Fixed percentages"
+msgstr "Tỷ lệ cố định"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_allocation_rule.py:0
+msgid "Fixed percentages must add up to 100%% (now %s%%)."
+msgstr "Tổng các tỷ lệ cố định phải bằng 100%% (hiện tại %s%%)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "For autonomous units GM2 is the unit result, after internal charges."
+msgstr "Với bộ phận tự chủ, GM2 là kết quả bộ phận, sau phí nộp công ty."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_manual_cost_action
+msgid ""
+"For example the real payroll total of delivery staff (bucket \"Labor cost "
+"variance\"), payroll of overhead teams, bonuses or insurance."
+msgstr ""
+"Ví dụ: tổng lương thực tế của nhân sự triển khai (nhóm \"Chênh lệch chi phí "
+"nhân sự\"), lương của các đội vận hành, thưởng hoặc bảo hiểm."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__project
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_project
+msgid "From projects"
+msgstr "Thu từ dự án"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__loaded_factor
+msgid "Fully-loaded factor"
+msgstr "Hệ số chi phí đầy đủ"
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM1"
+msgstr "GM1"
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM1 %"
+msgstr "GM1 %"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_gm_by_project
+msgid "GM1 % and GM2 % of the projects in your scope (lowest first)."
+msgstr "GM1 % và GM2 % của các dự án trong phạm vi của bạn (thấp nhất trước)."
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM2"
+msgstr "GM2"
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM2 %"
+msgstr "GM2 %"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "Generic"
+msgstr "Chung"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Give the reason of the rejection first."
+msgstr "Hãy nhập lý do từ chối trước."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__grade_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__grade_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Grade"
+msgstr "Bậc chi phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_employee__tnq_finance_grade_id
+msgid ""
+"Grade used to pick the standard hourly cost rate (with the job position)."
+msgstr ""
+"Bậc dùng để chọn đơn giá chi phí chuẩn mỗi giờ (cùng với vị trí công việc)."
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_gm_by_project
+msgid "Gross margin % by project"
+msgstr "Lãi gộp % theo dự án"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Gross margin (GM1)"
+msgstr "Lãi gộp (GM1)"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_hr
+msgid "HR & recruiting"
+msgstr "Nhân sự & tuyển dụng"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_hr
+msgid "HR team, recruiting fees, training, team building."
+msgstr "Đội HR, phí tuyển dụng, đào tạo, team building."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__headcount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__headcount
+msgid "Headcount"
+msgstr "Số nhân sự"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__hidden
+msgid "Hidden (counted in totals, not shown)"
+msgstr "Ẩn (vẫn tính vào tổng, không hiển thị)"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__hourly_cost
+msgid "Hourly Cost"
+msgstr "Chi phí mỗi giờ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__tnq_finance_sale_rate
+msgid "Hourly sale rate"
+msgstr "Đơn giá bán theo giờ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__hours
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__hours
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__hours
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Hours"
+msgstr "Giờ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Hours changed from %(old)s to %(new)s by the recomputation; the adjusted "
+"amount %(amount)s is kept."
+msgstr ""
+"Số giờ đổi từ %(old)s thành %(new)s khi tính lại; giữ nguyên số tiền đã điều"
+" chỉnh %(amount)s."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "How the cost of unbilled delivery staff is measured."
+msgstr "Cách đo lường chi phí của nhân sự triển khai chưa tính phí."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__id
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_report__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__id
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__id
+#: model:ir.model.fields,field_description:tnq_finance.field_report_tnq_finance_report_pnl_monthly__id
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__id
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_icon
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng cho biết hoạt động ngoại lệ."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu được chọn, các tin nhắn mới cần bạn chú ý."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu được chọn, một số tin nhắn gặp lỗi gửi."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.hr_department_view_form_tnq_finance
+msgid "Inherited from the parent department"
+msgstr "Kế thừa từ phòng ban cha"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__internal
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__internal
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__category_internal
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Internal"
+msgstr "Nội bộ"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_it
+msgid "Internal IT"
+msgstr "IT nội bộ"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_it
+msgid "Internal IT, equipment, company-wide software."
+msgstr "IT nội bộ, thiết bị, phần mềm dùng chung toàn công ty."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_suspense_action
+msgid ""
+"Internal amounts waiting for confirmation or rejected appear here until they are confirmed,\n"
+"                assigned to the buyer, written off or adjusted."
+msgstr ""
+"Các khoản nội bộ đang chờ xác nhận hoặc bị từ chối hiển thị tại đây cho đến khi được xác nhận,\n"
+"                gán cho phòng thuê, xoá nợ hoặc điều chỉnh."
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_pending_items
+msgid ""
+"Internal amounts waiting for confirmation or rejected, with the number of "
+"days pending."
+msgstr "Các khoản nội bộ đang chờ xác nhận hoặc bị từ chối, kèm số ngày treo."
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_entry_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_revenue_entry
+msgid "Internal and outside-project revenue"
+msgstr "Khoản thu nội bộ & ngoài dự án"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_category_action
+msgid ""
+"Internal categories are one side of an internal pair (eliminated at company level); chargeable\n"
+"                categories form the base of the percentage internal charges."
+msgstr ""
+"Danh mục nội bộ là một vế của cặp thu/chi nội bộ (được loại trừ ở cấp công ty); danh mục tính phí\n"
+"                là cơ sở của các khoản phí theo % doanh thu."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__internal_charge
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__charge
+msgid "Internal charge"
+msgstr "Phí nộp công ty"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_charge_rule_level
+msgid "Internal charge amount per cost grade"
+msgstr "Đơn giá phí nộp công ty theo bậc chi phí"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_charge_rule
+msgid "Internal charge rule"
+msgstr "Quy tắc phí nộp công ty"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_charge_rule_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_charge_rule
+msgid "Internal charge rules"
+msgstr "Biểu phí nội bộ"
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Internal charges"
+msgstr "Phí nộp công ty"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_charges_by_item
+msgid "Internal charges by item"
+msgstr "Phí nộp công ty theo khoản"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Internal charges income"
+msgstr "Thu phí nội bộ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Internal charges paid to the company by autonomous departments, per charge. "
+"At company scope internal charges are eliminated: use a department filter."
+msgstr ""
+"Phí nộp công ty của các phòng ban tự chủ, theo từng khoản. Ở phạm vi toàn "
+"công ty, phí nộp công ty được loại trừ: hãy lọc theo phòng ban."
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_charges_by_item
+msgid ""
+"Internal charges paid to the company by your autonomous departments, per "
+"charge. At company scope internal charges are eliminated (the chart is "
+"empty): use a department filter."
+msgstr ""
+"Phí nộp công ty của các phòng ban tự chủ trong phạm vi của bạn, theo từng "
+"khoản. Ở phạm vi toàn công ty, phí nộp công ty được loại trừ (biểu đồ "
+"trống): hãy lọc theo phòng ban."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__internal_purchase
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_internal_purchase
+msgid "Internal purchase"
+msgstr "Mua dịch vụ nội bộ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Internal revenue needs a buyer: a department or the company (shared "
+"services)."
+msgstr ""
+"Khoản thu nội bộ cần có bên mua: một phòng ban hoặc công ty (Khối dịch vụ "
+"chung)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__internal
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__category_internal
+msgid ""
+"Internal revenue: one side of an internal pair, eliminated at company scope."
+msgstr ""
+"Thu nội bộ: một vế của cặp thu/chi nội bộ, được loại trừ ở cấp công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__internal_support
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_internal_support
+msgid "Internal support"
+msgstr "Hỗ trợ nội bộ"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_entry_action
+msgid ""
+"Internal support, services sold to another unit or ad-hoc revenue. Internal entries are confirmed\n"
+"                by the manager of the buyer department; only confirmed entries count in the P&amp;L."
+msgstr ""
+"Hỗ trợ nội bộ, bán dịch vụ cho bộ phận khác hoặc thu ngoài dự án. Khoản nội bộ do quản lý\n"
+"                phòng mua xác nhận; chỉ khoản đã xác nhận mới được tính vào P&amp;L."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Internal transfer markup"
+msgstr "Hệ số chênh giá nội bộ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__is_executive
+msgid "Is Executive"
+msgstr "Là ban điều hành"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_is_follower
+msgid "Is Follower"
+msgstr "Đang theo dõi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__is_seller_manager
+msgid "Is Seller Manager"
+msgstr "Là quản lý phòng bán"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__job_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Job position"
+msgstr "Vị trí công việc"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_pnl_line.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__journal
+msgid "Journal items"
+msgstr "Bút toán"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__none
+msgid "Keep at department level"
+msgstr "Giữ ở cấp phòng ban"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__bucket_kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__kind
+msgid "Kind"
+msgstr "Loại"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__label
+msgid "Label"
+msgstr "Nhãn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__name
+msgid ""
+"Label of the charge line. Rules naming a department explicitly override "
+"generic rules with the same name."
+msgstr ""
+"Nhãn của dòng phí. Quy tắc ghi đích danh phòng ban sẽ thay thế quy tắc chung"
+" cùng tên."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__labor_variance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_labor_variance
+msgid "Labor cost variance"
+msgstr "Chênh lệch chi phí nhân sự"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Labor cost variance (real payroll - standard labor)"
+msgstr "Chênh lệch chi phí nhân sự (lương thực tế - chi phí nhân sự chuẩn)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Labor cost variance (real payroll − standard labor), executive only"
+msgstr ""
+"Chênh lệch chi phí nhân sự (lương thực tế − chi phí nhân sự chuẩn), chỉ Ban "
+"điều hành"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__variance
+msgid "Labor variance"
+msgstr "Chênh lệch chi phí nhân sự"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__leader_visibility
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__leader_visibility
+msgid "Leader Visibility"
+msgstr "Mức hiển thị cho trưởng nhóm"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_min_team_size
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_min_team_size
+msgid ""
+"Leaders and managers do not see direct labor detail (labor and other direct "
+"costs are merged, hours hidden) for projects or departments with fewer "
+"people than this, so that nobody can infer the cost of an individual."
+msgstr ""
+"Trưởng nhóm và quản lý không xem được chi tiết chi phí nhân sự trực tiếp "
+"(chi phí nhân sự và chi phí trực tiếp khác được gộp, ẩn số giờ) đối với dự "
+"án hoặc phòng ban có ít người hơn ngưỡng này, để không ai suy ra được chi "
+"phí của một cá nhân."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Leaders and managers do not see labor detail for projects or departments "
+"with fewer people than this."
+msgstr ""
+"Trưởng nhóm và quản lý không xem được chi tiết chi phí nhân sự đối với dự án"
+" hoặc phòng ban có ít người hơn ngưỡng này."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Leaders and managers will see this period. Publish?"
+msgstr "Trưởng nhóm và quản lý sẽ xem được kỳ này. Công bố?"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_licenses
+msgid "Licenses & tools"
+msgstr "License & công cụ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__line_ids
+msgid "Line"
+msgstr "Dòng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__line_count
+msgid "Line Count"
+msgstr "Số dòng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__line_type
+msgid "Line Type"
+msgstr "Loại dòng"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Lines"
+msgstr "Các dòng"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Loading…"
+msgstr "Đang tải…"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_loss_projects
+msgid "Loss-making projects"
+msgstr "Dự án lỗ"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__lump
+msgid "Lumped into \"Other operating costs\""
+msgstr "Gộp vào \"Chi phí vận hành khác\""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__hr_department__tnq_finance_mode__managed
+msgid "Managed by the company"
+msgstr "Công ty quản lý"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_management
+msgid "Management"
+msgstr "Ban lãnh đạo"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__manager_visibility
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__manager_visibility
+msgid "Manager Visibility"
+msgstr "Mức hiển thị cho quản lý"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__origin__manual
+msgid "Manual"
+msgstr "Nhập tay"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__manual_cost_id
+msgid "Manual Cost"
+msgstr "Chi phí nhập tay"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__manual
+msgid "Manual cost"
+msgstr "Chi phí nhập tay"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_manual_cost_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__allow_manual
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_manual
+msgid "Manual costs"
+msgstr "Chi phí nhập tay"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__project_id
+msgid ""
+"Manual entries: project of the seller. Cross-department timesheets: the "
+"buyer project."
+msgstr ""
+"Khoản nhập tay: dự án của phòng bán. Timesheet làm chéo: dự án của phòng "
+"thuê."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_manual_cost
+msgid "Manual monthly cost"
+msgstr "Chi phí nhập tay hàng tháng"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Markup added to the standard cost of staff working for another autonomous "
+"unit (internal sales). Departments can override it."
+msgstr ""
+"Hệ số cộng thêm vào chi phí chuẩn của nhân sự làm cho bộ phận tự chủ khác "
+"(bán dịch vụ nội bộ). Từng phòng ban có thể ghi đè."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_transfer_markup
+msgid "Markup on internal sales between units. Empty or 0: company value."
+msgstr ""
+"Hệ số chênh giá khi bán dịch vụ nội bộ giữa các bộ phận. Để trống hoặc 0: "
+"dùng giá trị của công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "Biểu tượng Material Symbols, ví dụ checklist"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "Minimum and maximum amounts cannot be negative."
+msgstr "Mức sàn và mức trần không được âm."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_min_team_size
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_min_team_size
+msgid "Minimum team size for labor detail"
+msgstr "Quy mô nhóm tối thiểu để xem chi tiết nhân sự"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Missing cost buckets: at least one direct labor, other direct cost, overhead"
+" and bench bucket is required."
+msgstr ""
+"Thiếu nhóm chi phí: cần ít nhất một nhóm chi phí nhân sự trực tiếp, chi phí "
+"trực tiếp khác, chi phí vận hành và bench."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__mode
+msgid "Mode"
+msgstr "Chế độ"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__month
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__month
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__month
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Month"
+msgstr "Tháng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__is_partial
+msgid "Month not over"
+msgstr "Tháng chưa kết thúc"
+
+#. module: tnq_finance
+#: model:ir.actions.report,name:tnq_finance.action_report_pnl_monthly
+msgid "Monthly P&L"
+msgstr "P&L hàng tháng"
+
+#. module: tnq_finance
+#: model:ir.module.module,summary:base.module_tnq_finance
+msgid ""
+"Monthly P&L by project and department with standard labor cost, overhead "
+"allocation, bench, published periods and visibility-aware gray zones"
+msgstr ""
+"P&L hàng tháng theo dự án và phòng ban với chi phí nhân sự chuẩn, phân bổ "
+"chi phí vận hành, bench, kỳ đã công bố và vùng xám theo mức hiển thị"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_report_tnq_finance_report_pnl_monthly
+msgid "Monthly P&L report"
+msgstr "Báo cáo P&L hàng tháng"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "Monthly P&amp;L"
+msgstr "P&amp;L hàng tháng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__allow_manual
+msgid "Monthly amounts can be entered manually (costs outside Odoo)."
+msgstr "Có thể nhập tay số tiền hàng tháng (chi phí ngoài Odoo)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__max_amount
+msgid "Monthly maximum"
+msgstr "Mức trần mỗi tháng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__min_amount
+msgid "Monthly minimum"
+msgstr "Mức sàn mỗi tháng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_rate__loaded_factor
+msgid "Multiplier for social charges, equipment, etc. 1.0 = no loading."
+msgstr "Hệ số cho bảo hiểm xã hội, thiết bị, v.v. 1.0 = không cộng thêm."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Hạn chót hoạt động của tôi"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__name
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Name"
+msgstr "Tên"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_result
+msgid "Net result"
+msgstr "Kết quả ròng"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Net:"
+msgstr "Ròng:"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__amount
+msgid "New amount"
+msgstr "Số tiền mới"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Hạn chót hoạt động tiếp theo"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "No delivery unit"
+msgstr "Chưa có đơn vị triển khai"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"No internal purchase bucket: the buyer side of internal revenue entries was "
+"not recorded."
+msgstr ""
+"Không có nhóm chi phí mua dịch vụ nội bộ: vế bên mua của các khoản thu nội "
+"bộ chưa được ghi nhận."
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "No published period is available yet."
+msgstr "Chưa có kỳ nào được công bố."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "No revenue category of kind 'Sale to another unit': create one first."
+msgstr ""
+"Chưa có danh mục thu loại 'Bán dịch vụ cho bộ phận khác': hãy tạo trước."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "No standard rate for: %s."
+msgstr "Chưa có đơn giá chuẩn cho: %s."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_suspense_action
+msgid "No suspense item"
+msgstr "Không có khoản treo"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Non-billable hours at standard rate"
+msgstr "Giờ không tính phí theo đơn giá chuẩn"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__res_company__tnq_finance_bench_mode__timesheet
+msgid "Non-billable timesheets only"
+msgstr "Chỉ timesheet không tính phí"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Not confirmed within %(days)s days by %(user)s: escalated to the executives."
+msgstr ""
+"%(user)s chưa xác nhận trong %(days)s ngày: đã chuyển lên ban điều hành."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__escalated_on
+msgid ""
+"Not confirmed within the deadline (Finance settings): escalated to an "
+"executive on this date."
+msgstr ""
+"Không được xác nhận trong hạn (thiết lập Tài chính): đã chuyển lên ban điều "
+"hành vào ngày này."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__note
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__note
+msgid "Note"
+msgstr "Ghi chú"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Nothing to show in your scope for this month."
+msgstr "Không có dữ liệu trong phạm vi của bạn cho tháng này."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số lượng hành động"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lỗi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn bị lỗi gửi"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_office
+msgid "Office & admin"
+msgstr "Văn phòng & hành chính"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__internal
+msgid "One side of an internal pair or a charge: eliminated at company scope."
+msgstr ""
+"Một vế của cặp thu/chi nội bộ hoặc một khoản phí: được loại trừ ở cấp công "
+"ty."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Only computed periods can be published."
+msgstr "Chỉ có thể công bố các kỳ đã tính."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only draft manual entries of a department you manage can be deleted."
+msgstr ""
+"Chỉ xoá được khoản nhập tay ở trạng thái nháp của phòng ban bạn quản lý."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only draft manual entries of a department you manage can be modified."
+msgstr ""
+"Chỉ sửa được khoản nhập tay ở trạng thái nháp của phòng ban bạn quản lý."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Only executives can compute, publish or reset finance periods."
+msgstr "Chỉ Ban điều hành mới có thể tính, công bố hoặc đặt lại kỳ tài chính."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can confirm or reject the entry %s."
+msgstr "Chỉ ban điều hành mới xác nhận hoặc từ chối được khoản %s."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can create entries in this state."
+msgstr "Chỉ ban điều hành mới tạo được khoản ở trạng thái này."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Only executives can drill down to source entries."
+msgstr "Chỉ Ban điều hành mới có thể xem chi tiết đến bút toán nguồn."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can resolve suspense items."
+msgstr "Chỉ ban điều hành mới xử lý được khoản treo."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Only the manager of the buyer department can confirm or reject the entry %s."
+msgstr "Chỉ quản lý phòng mua mới xác nhận hoặc từ chối được khoản %s."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only the seller department manager can submit the entry %s."
+msgstr "Chỉ quản lý phòng bán mới gửi xác nhận được khoản %s."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Open report"
+msgstr "Mở báo cáo"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Open the suspense items"
+msgstr "Mở danh sách khoản treo"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__overhead
+msgid "Operating overhead"
+msgstr "Chi phí vận hành"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__tnq_in_my_scope
+msgid "Opt In My Scope"
+msgstr "Thuộc phạm vi của tôi"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Optimize Finance"
+msgstr "Optimize Finance"
+
+#. module: tnq_finance
+#: model:ir.module.module,shortdesc:base.module_tnq_finance
+msgid "Optimize Suite - Finance (P&L and gray zones)"
+msgstr "Optimize Suite - Tài chính (P&L và vùng xám)"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__origin
+msgid "Origin"
+msgstr "Nguồn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__carried_from_month
+msgid ""
+"Original month of an entry handled after the P&L of that month was "
+"published: it is recorded in the first open month instead (the published "
+"figures never change)."
+msgstr ""
+"Tháng gốc của khoản thu được xử lý sau khi P&L tháng đó đã công bố: khoản "
+"được ghi nhận vào kỳ mở đầu tiên (số đã công bố không thay đổi)."
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__other
+msgid "Other"
+msgstr "Khác"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Other costs"
+msgstr "Chi phí khác"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__direct_other
+msgid "Other direct cost"
+msgstr "Chi phí trực tiếp khác"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_charge_default
+msgid "Other internal charges"
+msgstr "Phí nộp công ty khác"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_other
+msgid "Other operating costs"
+msgstr "Chi phí vận hành khác"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Other revenue"
+msgstr "Thu khác"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__other
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_other
+msgid "Outside projects / ad-hoc"
+msgstr "Thu ngoài dự án (ad-hoc)"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Overdue confirmation"
+msgstr "Quá hạn xác nhận"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Overhead"
+msgstr "Chi phí vận hành"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__is_default
+msgid ""
+"Overhead: receives expenses that match no bucket and the lumped amounts (\"Other operating costs\").\n"
+"Other direct cost: receives project-tagged expenses whose account matches no direct bucket."
+msgstr ""
+"Chi phí vận hành: nhận các khoản chi không khớp nhóm nào và các khoản bị gộp (\"Chi phí vận hành khác\").\n"
+"Chi phí trực tiếp khác: nhận các khoản chi gắn dự án có tài khoản không khớp nhóm trực tiếp nào."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "P&L %s"
+msgstr "P&L %s"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_pnl_line_action
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_graph
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_pivot
+msgid "P&L analysis"
+msgstr "Phân tích P&L"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_by_department
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_department
+msgid "P&L by department"
+msgstr "P&L theo phòng ban"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_by_project
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_project
+msgid "P&L by project"
+msgstr "P&L theo dự án"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "P&L computed by %s."
+msgstr "P&L được tính bởi %s."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_pnl_line
+msgid "P&L snapshot line"
+msgstr "Dòng snapshot P&L"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__pending
+msgid "Pending"
+msgstr "Treo"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Pending cost – awaiting confirmation:"
+msgstr "Chi treo – chờ xác nhận:"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Pending for"
+msgstr "Đã treo"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Pending revenue – awaiting confirmation:"
+msgstr "Thu treo – chờ xác nhận:"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__headcount
+msgid "People on the project"
+msgstr "Số người trong dự án"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__per_level
+msgid "Per cost grade"
+msgstr "Theo bậc chi phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__per_head
+msgid "Per head"
+msgstr "Theo đầu người"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__percentage
+msgid "Percentage"
+msgstr "Tỷ lệ phần trăm"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__rate
+msgid ""
+"Percentage for '% of revenue', amount per person for 'Per head', monthly "
+"amount for 'Fixed amount'."
+msgstr ""
+"Tỷ lệ % cho '% doanh thu', đơn giá mỗi người cho 'Theo đầu người', số tiền "
+"mỗi tháng cho 'Số tiền cố định'."
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_charge_rule_action
+msgid ""
+"Percentage of revenue, amount per head, per cost grade or a fixed monthly amount, with optional\n"
+"                monthly minimum and maximum."
+msgstr ""
+"Theo % doanh thu, đơn giá mỗi người, theo bậc chi phí hoặc số tiền cố định mỗi tháng, có thể đặt\n"
+"                mức sàn và mức trần mỗi tháng."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__period_id
+msgid "Period"
+msgstr "Kỳ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Period published by %s: leaders and managers can now see it."
+msgstr "Kỳ đã được công bố bởi %s: trưởng nhóm và quản lý giờ đã có thể xem."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Period reset to draft by %s."
+msgstr "Kỳ đã được đặt lại về nháp bởi %s."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__state
+msgid "Period status"
+msgstr "Trạng thái kỳ"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_period_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_period
+msgid "Periods"
+msgstr "Các kỳ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__analytic_account_ids
+msgid ""
+"Posted journal items distributed to these analytic accounts feed the bucket "
+"(project analytic accounts always take precedence)."
+msgstr ""
+"Các bút toán đã ghi sổ được phân bổ vào các tài khoản phân tích này sẽ đưa "
+"vào nhóm (tài khoản phân tích của dự án luôn được ưu tiên)."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__account_ids
+msgid ""
+"Posted journal items on these accounts feed the bucket. For the labor cost "
+"variance bucket, these are the real payroll accounts."
+msgstr ""
+"Các bút toán đã ghi sổ trên các tài khoản này sẽ đưa vào nhóm. Với nhóm "
+"chênh lệch chi phí nhân sự, đây là các tài khoản lương thực tế."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Prev. GM2"
+msgstr "GM2 kỳ trước"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Print PDF"
+msgstr "In PDF"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model,name:tnq_finance.model_project_project
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__project_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__project_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__project_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Project"
+msgstr "Dự án"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_loss_projects
+msgid "Projects with a negative contribution margin (GM2)."
+msgstr "Các dự án có lợi nhuận đóng góp (GM2) âm."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Publish"
+msgstr "Công bố"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__published
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Published"
+msgstr "Đã công bố"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__published_by_id
+msgid "Published By"
+msgstr "Người công bố"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__published_on
+msgid "Published On"
+msgstr "Thời điểm công bố"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Published before the end of the month: figures up to %s are provisional; "
+"reset and publish again after the month end."
+msgstr ""
+"Công bố khi tháng chưa kết thúc: số liệu đến %s là tạm tính; hãy đặt lại và "
+"công bố lại sau khi hết tháng."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Published period reset to draft by %s (hidden from leaders and managers "
+"until republished)."
+msgstr ""
+"Kỳ đã công bố được đặt lại về nháp bởi %s (ẩn với trưởng nhóm và quản lý cho"
+" đến khi được công bố lại)."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Published with %(count)s suspense items (not counted): %(items)s."
+msgstr "Đã công bố với %(count)s khoản treo (không tính): %(items)s."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__rate
+msgid "Rate"
+msgstr "Đơn giá / tỷ lệ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "Rates must be positive."
+msgstr "Đơn giá phải là số dương."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__rating_ids
+msgid "Ratings"
+msgstr "Đánh giá"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Real payroll %(real)s - standard labor %(std)s"
+msgstr "Lương thực tế %(real)s - chi phí nhân sự chuẩn %(std)s"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_labor_variance
+msgid ""
+"Real payroll (manual or payroll accounts) minus standard labor cost. "
+"Executive-only."
+msgstr ""
+"Lương thực tế (nhập tay hoặc tài khoản lương) trừ chi phí nhân sự chuẩn. Chỉ"
+" Ban điều hành."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_manual_cost.py:0
+msgid "Real payroll is company-level: leave department and project empty."
+msgstr ""
+"Lương thực tế được ghi nhận ở cấp công ty: để trống phòng ban và dự án."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__reason
+msgid "Reason"
+msgstr "Lý do"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_entry_action
+msgid "Record revenue outside customer invoices"
+msgstr "Ghi nhận khoản thu ngoài hoá đơn khách hàng"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry_wizard__mode__reject
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Reject"
+msgstr "Từ chối"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__reject_reason
+msgid "Reject Reason"
+msgstr "Lý do từ chối"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry_wizard
+msgid "Reject or adjust a revenue entry"
+msgstr "Từ chối hoặc điều chỉnh khoản thu"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__rejected
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Rejected"
+msgstr "Bị từ chối"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Rejected by %(user)s: %(entry)s. Assign it to the buyer, adjust it or write "
+"it off."
+msgstr ""
+"%(user)s đã từ chối: %(entry)s. Hãy giao cho bên mua, điều chỉnh hoặc xoá "
+"sổ."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Rejected by %(user)s: %(reason)s"
+msgstr "%(user)s đã từ chối: %(reason)s"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_office
+msgid "Rent, utilities, administration, accounting, legal."
+msgstr "Thuê văn phòng, điện nước, hành chính, kế toán, pháp lý."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Reset the period %s to draft before recomputing it."
+msgstr "Hãy đặt lại kỳ %s về nháp trước khi tính lại."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Reset to draft"
+msgstr "Đặt lại về nháp"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Resolve the suspense item"
+msgstr "Xử lý khoản treo"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_user_id
+msgid "Responsible User"
+msgstr "Người phụ trách"
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__revenue
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__revenue
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__revenue
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Revenue"
+msgstr "Doanh thu"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__revenue_category_id
+msgid "Revenue Category"
+msgstr "Danh mục thu"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_by_month
+msgid ""
+"Revenue and contribution margin (GM2) of published periods in your scope."
+msgstr ""
+"Doanh thu và lợi nhuận đóng góp (GM2) của các kỳ đã công bố trong phạm vi "
+"của bạn."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__category_ids
+msgid "Revenue base of '% of revenue'. Empty: chargeable categories."
+msgstr "Cơ sở doanh thu của '% doanh thu'. Để trống: các danh mục tính phí."
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_by_category
+msgid "Revenue by category"
+msgstr "Thu theo danh mục"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_by_month
+msgid "Revenue by month"
+msgstr "Doanh thu theo tháng"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_category_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__category_ids
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_revenue_category
+msgid "Revenue categories"
+msgstr "Danh mục thu"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__category_id
+msgid "Revenue category"
+msgstr "Danh mục thu"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_per_head
+msgid ""
+"Revenue divided by the average headcount, compared with the previous period."
+msgstr "Doanh thu chia cho số nhân sự bình quân, so với kỳ trước."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Revenue divided by the average monthly headcount of your scope."
+msgstr "Doanh thu chia cho số nhân sự bình quân tháng trong phạm vi của bạn."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Revenue entries changed since the last computation: P&L recomputed by %s "
+"before publishing."
+msgstr ""
+"Khoản thu đã thay đổi từ lần tính gần nhất: P&L được %s tính lại trước khi "
+"công bố."
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_entry_wizard_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__entry_id
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__entry
+msgid "Revenue entry"
+msgstr "Khoản thu"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry
+msgid "Revenue entry (internal or outside projects)"
+msgstr "Khoản thu (nội bộ hoặc ngoài dự án)"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry_detail
+msgid "Revenue entry detail (person x hours)"
+msgstr "Chi tiết khoản thu (người × giờ)"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_per_head
+msgid "Revenue per head"
+msgstr "Doanh thu bình quân đầu người"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_unit_result_by_month
+msgid ""
+"Revenue, internal charges and unit result of published periods in your "
+"scope."
+msgstr ""
+"Doanh thu, phí nộp công ty và kết quả bộ phận của các kỳ đã công bố trong "
+"phạm vi của bạn."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__rule_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__rule_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__rule_id
+msgid "Rule"
+msgstr "Quy tắc"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Lỗi gửi SMS"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__internal_sale
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_internal_sale
+msgid "Sale to another unit"
+msgstr "Bán dịch vụ cho bộ phận khác"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_sales
+msgid "Sales/BD"
+msgstr "Kinh doanh/BD"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Scope"
+msgstr "Phạm vi"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Seller"
+msgstr "Bên bán"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__seller_department_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Seller department"
+msgstr "Phòng ban bán"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Send for confirmation"
+msgstr "Gửi xác nhận"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__sequence
+msgid "Sequence"
+msgstr "Thứ tự"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_internal_purchase
+msgid "Services bought from another unit of the company (direct cost)."
+msgstr "Dịch vụ mua từ bộ phận khác trong công ty (chi phí trực tiếp)."
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_settings_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_settings
+msgid "Settings"
+msgstr "Thiết lập"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+msgid "Shared services"
+msgstr "Khối dịch vụ chung"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ""
+"Small team: labor and other direct costs are merged to protect individual "
+"costs"
+msgstr ""
+"Nhóm nhỏ: chi phí nhân sự và chi phí trực tiếp khác được gộp để bảo vệ chi "
+"phí cá nhân"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Small-team guard"
+msgstr "Bảo vệ nhóm nhỏ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__leader_visibility
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__manager_visibility
+msgid "Snapshot of the bucket visibility at compute time."
+msgstr "Snapshot mức hiển thị của nhóm chi phí tại thời điểm tính."
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_licenses
+msgid "Software licenses and tools bought for a project."
+msgstr "License phần mềm và công cụ mua cho dự án."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__source
+msgid "Source"
+msgstr "Nguồn"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Source lines"
+msgstr "Các dòng nguồn"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Sources"
+msgstr "Nguồn"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__spread_to_projects
+msgid "Spread To Projects"
+msgstr "Chia xuống dự án"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__spread_to_projects
+msgid ""
+"Spread the charge to the department's projects by billable hours (default: "
+"keep it at department level)."
+msgstr ""
+"Chia khoản phí xuống các dự án của phòng ban theo giờ tính phí (mặc định: "
+"giữ ở cấp phòng ban)."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Staff working for other units"
+msgstr "Nhân sự làm cho phòng khác"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__standard_cost
+msgid "Standard cost / hour"
+msgstr "Chi phí chuẩn / giờ"
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_rate_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_rate
+msgid "Standard cost rates"
+msgstr "Đơn giá chi phí chuẩn"
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_cost_rate
+msgid "Standard hourly cost rate"
+msgstr "Đơn giá chi phí chuẩn theo giờ"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid ""
+"Standard labor cost (hours x standard rates), not real salaries.\n"
+"                            Overhead is shown according to your access level; totals and margins always include every cost."
+msgstr ""
+"Chi phí nhân sự chuẩn (số giờ x đơn giá chuẩn), không phải lương thực tế.\n"
+"                            Chi phí vận hành được hiển thị theo cấp truy cập của bạn; tổng và biên lợi nhuận luôn bao gồm mọi chi phí."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__state
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__state
+msgid "State"
+msgstr "Trạng thái"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__info
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__stat
+msgid "Statistics"
+msgstr "Thống kê"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên hoạt động\n"
+"Quá hạn: Đã quá hạn chót\n"
+"Hôm nay: Hoạt động diễn ra hôm nay\n"
+"Đã lên kế hoạch: Hoạt động trong tương lai."
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_subcontractors
+msgid "Subcontractors"
+msgstr "Thầu phụ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__submitted_on
+msgid "Submitted On"
+msgstr "Ngày gửi"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__total_revenue
+msgid ""
+"Sum of every counted revenue line of the period, gross: it includes internal"
+" revenue (internal sales and support between units) and the fee income of "
+"internal charges, which the company P&L eliminates."
+msgstr ""
+"Tổng mọi dòng doanh thu được tính của kỳ, chưa loại trừ: gồm doanh thu nội "
+"bộ (bán dịch vụ và hỗ trợ giữa các bộ phận) và thu phí nộp công ty, là các "
+"khoản P&L toàn công ty loại trừ."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__pending
+msgid "Suspense amount: shown but never counted in the margins."
+msgstr "Khoản treo: hiển thị nhưng không bao giờ tính vào lãi gộp và kết quả."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid ""
+"Suspense item: shown in the P&amp;L of both departments but not counted "
+"until it is confirmed."
+msgstr ""
+"Khoản treo: hiển thị trong P&amp;L của cả hai phòng ban nhưng không được "
+"tính cho đến khi được xác nhận."
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_suspense_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_suspense
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_pending_items
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Suspense items"
+msgstr "Khoản treo"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__department_ids
+msgid "Target departments"
+msgstr "Phòng ban đích"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__tnq_in_my_scope
+msgid "Technical: entry of a department managed by the current user."
+msgstr "Kỹ thuật: khoản thu của phòng ban do người dùng hiện tại quản lý."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__is_executive
+msgid "Technical: the current user is an executive."
+msgstr "Kỹ thuật: người dùng hiện tại thuộc ban điều hành."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__is_seller_manager
+msgid "Technical: the current user manages the seller department."
+msgstr "Kỹ thuật: người dùng hiện tại quản lý phòng bán."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__can_confirm
+msgid "Technical: the current user may confirm or reject the entry."
+msgstr "Kỹ thuật: người dùng hiện tại được xác nhận hoặc từ chối khoản này."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"The Total adds up the departments gross: it includes internal revenue "
+"(internal sales and support between units) and the fee income of internal "
+"charges (Shared services), which the company P&L eliminates."
+msgstr ""
+"Dòng Tổng cộng các phòng ban chưa loại trừ: gồm doanh thu nội bộ (bán dịch "
+"vụ và hỗ trợ giữa các bộ phận) và thu phí nộp công ty (Khối dịch vụ chung), "
+"là các khoản P&L toàn công ty loại trừ."
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_cost_bucket_code_company_uniq
+msgid "The bucket code must be unique per company."
+msgstr "Mã nhóm chi phí phải là duy nhất trong mỗi công ty."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The buyer department must differ from the seller department."
+msgstr "Phòng mua phải khác phòng bán."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "The company P&L is reserved to executives."
+msgstr "P&L công ty chỉ dành cho Ban điều hành."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid ""
+"The cost stays with the seller department and no revenue is recorded. "
+"Continue?"
+msgstr "Chi phí ở lại phòng bán và không ghi nhận thu. Tiếp tục?"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "The end date cannot be before the start date."
+msgstr "Ngày kết thúc không được trước ngày bắt đầu."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The entry %(entry)s is not in a suitable status (%(state)s)."
+msgstr "Khoản %(entry)s không ở trạng thái phù hợp (%(state)s)."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid ""
+"The entry is sent again to the buyer for confirmation with the new amount;\n"
+"                    recomputing the period keeps it."
+msgstr ""
+"Khoản thu được gửi lại cho phòng thuê xác nhận với số tiền mới;\n"
+"                    tính lại kỳ vẫn giữ nguyên số này."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_bucket.py:0
+msgid "The labor cost variance is executive-only: it must stay hidden."
+msgstr ""
+"Chênh lệch chi phí nhân sự chỉ dành cho Ban điều hành: phải luôn ở chế độ "
+"ẩn."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "The minimum amount cannot exceed the maximum amount."
+msgstr "Mức sàn không được lớn hơn mức trần."
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "The month is not over: provisional figures up to"
+msgstr "Tháng chưa kết thúc: số liệu tạm tính đến"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid ""
+"The month is not over: provisional figures. Bench and monthly internal "
+"charges only cover the days elapsed."
+msgstr ""
+"Tháng chưa kết thúc: số liệu tạm tính. Bench và phí nộp công ty theo tháng "
+"chỉ tính cho số ngày đã qua."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The period %(old)s is published: recorded in the period %(new)s."
+msgstr "Kỳ %(old)s đã công bố: ghi nhận vào kỳ %(new)s."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"The snapshot stopped before the data available today: P&L recomputed by %s "
+"before publishing."
+msgstr ""
+"Lần tính trước dừng trước dữ liệu hiện có: %s đã tính lại P&L trước khi công"
+" bố."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "The validity end date is before its start date."
+msgstr "Ngày hết hiệu lực trước ngày bắt đầu hiệu lực."
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_period_month_company_uniq
+msgid "There is already a period for this month."
+msgstr "Đã có kỳ cho tháng này."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid ""
+"This bucket is computed from timesheets (or capacity) at standard hourly "
+"rates."
+msgstr ""
+"Nhóm này được tính từ timesheet (hoặc công suất) theo đơn giá chuẩn mỗi giờ."
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_direct_labor
+msgid ""
+"Timesheet hours x standard hourly rate (job/grade). Never real salaries."
+msgstr ""
+"Giờ timesheet x đơn giá chuẩn mỗi giờ (vị trí/bậc). Không bao giờ dùng lương"
+" thực tế."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_pnl_line.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__timesheet
+msgid "Timesheets"
+msgstr "Timesheet"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Timesheets at standard rate"
+msgstr "Timesheet theo đơn giá chuẩn"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_list
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_list
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rule_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_suspense_view_list
+msgid "Total"
+msgstr "Tổng"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_cost
+msgid "Total Cost"
+msgstr "Tổng chi phí"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_revenue
+msgid "Total Revenue"
+msgstr "Tổng doanh thu"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Totals (executive)"
+msgstr "Tổng (Ban điều hành)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Totals include costs that are not itemized at your access level."
+msgstr ""
+"Tổng số bao gồm các khoản chi phí không được liệt kê chi tiết ở cấp truy cập"
+" của bạn."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_transfer_markup
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_transfer_markup
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_transfer_markup
+msgid "Transfer markup (%)"
+msgstr "Hệ số chênh giá nội bộ (%)"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_travel
+msgid "Travel & expenses"
+msgstr "Đi lại & chi phí"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Type"
+msgstr "Loại"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Loại hoạt động ngoại lệ trên bản ghi."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Unassigned"
+msgstr "Chưa gán"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__capacity
+msgid "Unbilled capacity"
+msgstr "Công suất chưa tính phí"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Unbilled capacity at standard rate"
+msgstr "Công suất chưa tính phí theo đơn giá chuẩn"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_bench
+msgid ""
+"Unbilled capacity of delivery staff at standard rate, allocated to the "
+"department's projects."
+msgstr ""
+"Công suất chưa tính phí của nhân sự triển khai theo đơn giá chuẩn, phân bổ "
+"vào các dự án của phòng ban."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Unconfirmed internal amounts: shown in the P&L, never counted. Rejected "
+"items in red."
+msgstr ""
+"Các khoản nội bộ chưa xác nhận: hiển thị trong P&L, không được tính. Khoản "
+"bị từ chối hiển thị màu đỏ."
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Unit result"
+msgstr "Kết quả bộ phận"
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_unit_result_by_month
+msgid "Unit result by month"
+msgstr "Kết quả bộ phận theo tháng"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Unknown report scope."
+msgstr "Phạm vi báo cáo không xác định."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Unsupported search on %s."
+msgstr "Không hỗ trợ tìm kiếm trên %s."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Use the confirmation buttons to change the status of an entry."
+msgstr "Hãy dùng các nút xác nhận để đổi trạng thái của khoản thu."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_project_project__tnq_finance_sale_rate
+msgid ""
+"Used for accrued (unbilled) T&M revenue. Empty: the company default rate is "
+"used."
+msgstr ""
+"Dùng cho doanh thu dồn tích T&M (chưa xuất hóa đơn). Để trống: dùng đơn giá "
+"mặc định của công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_sale_rate
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_sale_rate
+msgid "Used for accrued revenue when the project has no own hourly sale rate."
+msgstr ""
+"Dùng cho doanh thu dồn tích khi dự án không có đơn giá bán theo giờ riêng."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__date_from
+msgid "Valid from"
+msgstr "Hiệu lực từ"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__date_to
+msgid "Valid to"
+msgstr "Hiệu lực đến"
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_subcontractors
+msgid ""
+"Vendor bills of subcontractors tagged with the project analytic account."
+msgstr ""
+"Hóa đơn nhà cung cấp của thầu phụ được gắn tài khoản phân tích của dự án."
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_report
+msgid "Viewer-aware P&L report service"
+msgstr "Dịch vụ báo cáo P&L theo quyền người xem"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "Visibility (executives always see detail)"
+msgstr "Mức hiển thị (Ban điều hành luôn xem chi tiết)"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__to_confirm
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Waiting for confirmation"
+msgstr "Chờ xác nhận"
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__tnq_awaiting_me
+msgid ""
+"Waiting for confirmation and confirmed by the current user: manager of the "
+"buyer department, or executive for ad-hoc entries and sales to the company."
+msgstr ""
+"Đang chờ xác nhận và do người dùng hiện tại xác nhận: quản lý phòng mua, "
+"hoặc ban điều hành với khoản ad-hoc và khoản bán cho công ty."
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__tnq_awaiting_me
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Waiting for my confirmation"
+msgstr "Cần tôi xác nhận"
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__warning_note
+msgid "Warning Note"
+msgstr "Ghi chú cảnh báo"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "What goes into this bucket"
+msgstr "Những gì được đưa vào nhóm này"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Why is this amount not accepted?"
+msgstr "Vì sao không chấp nhận khoản này?"
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rule_action
+msgid ""
+"Without a rule, a bucket is allocated to departments by headcount, then to "
+"their projects by billable hours."
+msgstr ""
+"Nếu không có quy tắc, nhóm chi phí được phân bổ cho các phòng ban theo số "
+"nhân sự, sau đó cho các dự án của phòng ban theo giờ tính phí."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Write off"
+msgstr "Xoá nợ"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__written_off
+msgid "Written off"
+msgstr "Đã xoá nợ"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Written off by %s: the cost stays with the seller, no revenue."
+msgstr "%s đã xoá nợ: chi phí ở lại phòng bán, không ghi nhận thu."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "You can only create entries for an autonomous department you manage."
+msgstr "Bạn chỉ tạo được khoản thu cho phòng ban tự chủ do bạn quản lý."
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "You cannot change this entry."
+msgstr "Bạn không được sửa khoản này."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "days."
+msgstr "ngày."
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_form
+msgid "e.g. Delivery payroll (real), office rent"
+msgstr "ví dụ: Lương nhân sự triển khai (thực tế), thuê văn phòng"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "e.g. HR service fee"
+msgstr "ví dụ: Phí dịch vụ HR"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "e.g. Office & admin"
+msgstr "ví dụ: Văn phòng & hành chính"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rule_view_form
+msgid "e.g. Office by headcount"
+msgstr "ví dụ: Văn phòng theo số nhân sự"
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "e.g. QA support for the mobile team"
+msgstr "ví dụ: Hỗ trợ QA cho đội mobile"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "h)"
+msgstr "h)"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "prev."
+msgstr "kỳ trước"
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+msgid "share of autonomous departments, kept in Shared services"
+msgstr "phần của bộ phận tự chủ, giữ ở khối dịch vụ chung"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "small team"
+msgstr "nhóm nhỏ"
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "vs prev."
+msgstr "so với kỳ trước"

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_pnl_by_project" model="ir.actions.client">
+        <field name="name">P&amp;L by project</field>
+        <field name="tag">tnq_finance.pnl_report</field>
+        <field name="context">{'tnq_scope': 'project'}</field>
+    </record>
+    <record id="action_pnl_by_department" model="ir.actions.client">
+        <field name="name">P&amp;L by department</field>
+        <field name="tag">tnq_finance.pnl_report</field>
+        <field name="context">{'tnq_scope': 'department'}</field>
+    </record>
+    <record id="action_pnl_company" model="ir.actions.client">
+        <field name="name">Company P&amp;L</field>
+        <field name="tag">tnq_finance.pnl_report</field>
+        <field name="context">{'tnq_scope': 'company'}</field>
+    </record>
+</odoo>

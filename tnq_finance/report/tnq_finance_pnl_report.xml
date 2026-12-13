@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_pnl_monthly" model="ir.actions.report">
+        <field name="name">Monthly P&amp;L</field>
+        <field name="model">tnq.finance.period</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">tnq_finance.report_pnl_monthly</field>
+        <field name="print_report_name">'P&amp;L %s' % object.name</field>
+        <field name="binding_model_id" ref="model_tnq_finance_period"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <template id="report_pnl_entity_table">
+        <t t-set="has_charges" t-value="any(e['values'].get('charges') for e in report['entities'])"/>
+        <t t-set="ncols" t-value="12 if has_charges else 11"/>
+        <table class="table table-sm o_main_table mb-4" style="font-size: 11px;">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th class="text-end">Revenue</th>
+                    <th class="text-end">Direct labor</th>
+                    <th class="text-end">Direct other</th>
+                    <th class="text-end">GM1</th>
+                    <th class="text-end">GM1 %</th>
+                    <th class="text-end">Overhead</th>
+                    <th class="text-end">Bench</th>
+                    <th class="text-end" t-if="has_charges">Internal charges</th>
+                    <th class="text-end">GM2</th>
+                    <th class="text-end">GM2 %</th>
+                    <th class="text-end">Prev. GM2</th>
+                </tr>
+            </thead>
+            <tbody>
+                <t t-foreach="report['entities'] + ([report['total']] if report['total'] and len(report['entities']) &gt; 1 else [])" t-as="entity">
+                    <t t-set="v" t-value="entity['values']"/>
+                    <tr t-att-class="'fw-bold' if entity is report['total'] else ''">
+                        <td>
+                            <span t-out="entity['name']"/>
+                            <span t-if="entity['guarded']" class="text-muted"> (small team: direct costs merged)</span>
+                        </td>
+                        <td class="text-end" t-out="money(v['revenue'])"/>
+                        <t t-if="entity['guarded']">
+                            <td class="text-end" colspan="2" t-out="money(v['direct_total'])"/>
+                        </t>
+                        <t t-else="">
+                            <td class="text-end" t-out="money(v['direct_labor'])"/>
+                            <td class="text-end" t-out="money(v['direct_other'])"/>
+                        </t>
+                        <td class="text-end" t-out="money(v['gm1'])"/>
+                        <td class="text-end" t-out="pct(v['gm1_pct'])"/>
+                        <td class="text-end" t-out="money(v['overhead'])"/>
+                        <td class="text-end" t-out="money(v['bench'])"/>
+                        <td class="text-end" t-if="has_charges" t-out="money(v['charges']) if v.get('charges') else ''"/>
+                        <td class="text-end" t-out="money(v['gm2'])"/>
+                        <td class="text-end" t-out="pct(v['gm2_pct'])"/>
+                        <td class="text-end" t-out="money(entity['previous']['gm2']) if entity['previous'] else '—'"/>
+                    </tr>
+                    <t t-if="entity.get('autonomous')">
+                        <tr class="text-muted">
+                            <td style="padding-left: 12px;" colspan="2"><em>Revenue by category</em></td>
+                            <td t-att-colspan="ncols - 2"/>
+                        </tr>
+                        <tr t-foreach="v.get('revenue_by_category', [])" t-as="row" class="text-muted">
+                            <td style="padding-left: 24px;" t-out="row['label']"/>
+                            <td class="text-end" t-out="money(row['amount'])"/>
+                            <td t-att-colspan="ncols - 2"/>
+                        </tr>
+                    </t>
+                    <!-- same rule as the screen report: the charges block whenever the entity has charges -->
+                    <t t-if="v.get('charge_rule_rows')">
+                        <tr class="text-muted">
+                            <td style="padding-left: 12px;" colspan="2"><em>Internal charges</em></td>
+                            <td t-att-colspan="ncols - 2"/>
+                        </tr>
+                        <tr t-foreach="v['charge_rule_rows']" t-as="row" class="text-muted">
+                            <td style="padding-left: 24px;" colspan="8" t-out="row['label']"/>
+                            <td class="text-end" t-out="money(row['amount'])"/>
+                            <td t-att-colspan="ncols - 9"/>
+                        </tr>
+                    </t>
+                    <tr t-if="entity.get('autonomous')">
+                        <td style="padding-left: 12px;" t-att-colspan="9 if has_charges else 8"><strong>Unit result</strong></td>
+                        <td class="text-end"><strong t-out="money(v['unit_result'])"/></td>
+                        <td t-att-colspan="ncols - (10 if has_charges else 9)"/>
+                    </tr>
+                    <tr t-foreach="entity['overhead_rows']" t-as="row" class="text-muted">
+                        <td style="padding-left: 24px;" colspan="6" t-out="row['label']"/>
+                        <td class="text-end" t-out="money(row['amount'])"/>
+                        <td t-att-colspan="ncols - 7"/>
+                    </tr>
+                    <tr t-if="v.get('pending_in') or v.get('pending_out')" style="background-color: #fff3cd;">
+                        <td style="padding-left: 12px;"><strong>Suspense items</strong> (shown, not counted)</td>
+                        <td t-att-colspan="ncols - 1">
+                            <span t-if="v.get('pending_in')">Pending revenue – awaiting confirmation: <strong t-out="money(v['pending_in'])"/></span>
+                            <span t-if="v.get('pending_in') and v.get('pending_out')"> · </span>
+                            <span t-if="v.get('pending_out')">Pending cost – awaiting confirmation: <strong t-out="money(v['pending_out'])"/></span>
+                        </td>
+                    </tr>
+                    <tr t-if="report['scope'] == 'company' and 'labor_variance' in v">
+                        <td colspan="8">Labor cost variance (real payroll - standard labor)</td>
+                        <td class="text-end" t-out="money(v.get('labor_variance'))"/>
+                        <td t-att-colspan="ncols - 9"/>
+                    </tr>
+                </t>
+            </tbody>
+        </table>
+    </template>
+
+    <template id="report_pnl_monthly">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="period">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Monthly P&amp;L <span t-field="period.name"/></h2>
+                        <p t-if="period.is_partial" class="alert alert-warning">
+                            The month is not over: provisional figures up to <span t-field="period.as_of"/>.
+                            Bench and monthly internal charges only cover the days elapsed.
+                        </p>
+                        <p class="text-muted">
+                            Standard labor cost (hours x standard rates), not real salaries.
+                            Overhead is shown according to your access level; totals and margins always include every cost.
+                        </p>
+                        <t t-foreach="sections[period.id]" t-as="section">
+                            <t t-set="report" t-value="section[1]"/>
+                            <t t-if="report['entities']">
+                                <h4 t-out="section[0]"/>
+                                <t t-call="tnq_finance.report_pnl_entity_table"/>
+                                <t t-if="report['scope'] == 'company' and report['total']">
+                                    <p>
+                                        <strong>Net result after labor variance:</strong>
+                                        <span t-out="money(report['total']['values'].get('net'))"/>
+                                    </p>
+                                </t>
+                            </t>
+                        </t>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

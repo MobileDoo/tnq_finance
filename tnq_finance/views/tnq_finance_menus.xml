@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_tnq_finance" name="Finance" parent="tnq_base.menu_tnq_root" sequence="50"
+              groups="tnq_base.group_leader"/>
+    <menuitem id="menu_tnq_finance_pnl_project" name="P&amp;L by project" parent="menu_tnq_finance"
+              action="action_pnl_by_project" sequence="10" groups="tnq_base.group_leader"/>
+    <menuitem id="menu_tnq_finance_pnl_department" name="P&amp;L by department" parent="menu_tnq_finance"
+              action="action_pnl_by_department" sequence="20" groups="tnq_base.group_manager"/>
+    <menuitem id="menu_tnq_finance_pnl_company" name="Company P&amp;L" parent="menu_tnq_finance"
+              action="action_pnl_company" sequence="25" groups="tnq_base.group_executive"/>
+    <menuitem id="menu_tnq_finance_period" name="Periods" parent="menu_tnq_finance"
+              action="tnq_finance_period_action" sequence="30" groups="tnq_base.group_leader"/>
+    <menuitem id="menu_tnq_finance_analysis" name="Analysis" parent="menu_tnq_finance"
+              action="tnq_finance_pnl_line_action" sequence="40" groups="tnq_base.group_executive"/>
+    <menuitem id="menu_tnq_finance_manual" name="Manual costs" parent="menu_tnq_finance"
+              action="tnq_finance_manual_cost_action" sequence="50" groups="tnq_base.group_executive"/>
+    <menuitem id="menu_tnq_finance_revenue_entry" name="Internal and outside-project revenue" parent="menu_tnq_finance"
+              action="tnq_finance_revenue_entry_action" sequence="45" groups="tnq_base.group_manager"/>
+    <menuitem id="menu_tnq_finance_suspense" name="Suspense items" parent="menu_tnq_finance"
+              action="tnq_finance_suspense_action" sequence="46" groups="tnq_base.group_manager"/>
+    <menuitem id="menu_tnq_finance_config" name="Configuration" parent="menu_tnq_finance" sequence="90"
+              groups="tnq_base.group_executive"/>
+    <menuitem id="menu_tnq_finance_bucket" name="Cost buckets" parent="menu_tnq_finance_config"
+              action="tnq_finance_bucket_action" sequence="10"/>
+    <menuitem id="menu_tnq_finance_rate" name="Standard cost rates" parent="menu_tnq_finance_config"
+              action="tnq_finance_rate_action" sequence="20"/>
+    <menuitem id="menu_tnq_finance_grade" name="Cost grades" parent="menu_tnq_finance_config"
+              action="tnq_finance_grade_action" sequence="25"/>
+    <menuitem id="menu_tnq_finance_rule" name="Allocation rules" parent="menu_tnq_finance_config"
+              action="tnq_finance_rule_action" sequence="30"/>
+    <menuitem id="menu_tnq_finance_charge_rule" name="Internal charge rules" parent="menu_tnq_finance_config"
+              action="tnq_finance_charge_rule_action" sequence="40"/>
+    <menuitem id="menu_tnq_finance_revenue_category" name="Revenue categories" parent="menu_tnq_finance_config"
+              action="tnq_finance_revenue_category_action" sequence="45"/>
+    <menuitem id="menu_tnq_finance_settings" name="Settings" parent="menu_tnq_finance_config"
+              action="tnq_finance_settings_action" sequence="90" groups="base.group_system"/>
+</odoo>

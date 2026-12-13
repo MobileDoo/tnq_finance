@@ -1,0 +1,3305 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tnq_finance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 20:35+0000\n"
+"PO-Revision-Date: 2026-12-10 20:35+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__percent
+msgid "% of revenue"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "%(basis)s × %(days)s/%(total)s days"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(buyer)s has not confirmed: %(entry)s. Confirm, adjust or follow up."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(seller)s asks you to confirm: %(entry)s"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "%(seller)s staff on %(project)s"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "%s (allocated)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.report,print_report_name:tnq_finance.action_report_pnl_monthly
+msgid "'P&L %s' % object.name"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(not published)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(provisional)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "(shown, not counted)"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "(small team: direct costs merged)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ", compared with"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid ""
+".\n"
+"                            Bench and monthly internal charges only cover the days elapsed."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ""
+".\n"
+"                            Direct labor = hours × standard rates (not salaries). Click a line for the cost breakdown."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__max_amount
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__min_amount
+msgid "0: none."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<em>Internal charges</em>"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<em>Revenue by category</em>"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "<strong>Net result after labor variance:</strong>"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "<strong>Rejected:</strong>"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<strong>Suspense items</strong> (shown, not counted)"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "<strong>Unit result</strong>"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid ""
+"A rule naming departments overrides the generic rule with the same name for those departments.\n"
+"                        Charges are prices set by the company, not the real cost of the shared services."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__account_id
+msgid "Account"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__account_ids
+msgid "Accounts"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_accrual
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_accrual
+msgid "Accrue unbilled T&M revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__accrual
+msgid "Accrued revenue"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Accrued unbilled T&M revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_needaction
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__active
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__active
+msgid "Active"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_plans_ids
+msgid "Activity Plans"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Add accrued revenue for billable T&M / ODC hours not invoiced yet (hours x "
+"hourly sale rate)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_accrual
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_accrual
+msgid ""
+"Add accrued revenue for billable hours of Time & Material / ODC projects "
+"that are not invoiced yet (hours x hourly sale rate)."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Adjust"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Adjust and send again"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry_wizard__mode__adjust
+msgid "Adjust the amount"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__adjusted
+msgid "Adjusted"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__allocated
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Allocated"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__alloc_basis
+msgid "Allocation basis"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_rule_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_rule
+msgid "Allocation rules"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__amount
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__amount
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Amount"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Amount adjusted by %(user)s from %(old)s to %(new)s and sent again for "
+"confirmation."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__amount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__amount
+msgid "Amount only (one row)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__adjusted
+msgid "Amount set by an executive: recomputing the period keeps it."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__level_line_ids
+msgid "Amounts per grade"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_analysis
+msgid "Analysis"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__analytic_account_ids
+msgid "Analytic accounts"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__month
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__month
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__date
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__month
+msgid "Any day of the month; stored as the first day."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Assign to the buyer"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Assigned to the buyer by %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_attachment_count
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__hr_department__tnq_finance_mode__autonomous
+msgid "Autonomous"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__basis
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_search
+msgid "Basis"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__bench
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_bench
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Bench"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_bench_mode
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_bench_mode
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Bench cost basis"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__hours
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__hours
+msgid "Billable hours"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_management
+msgid ""
+"Board and management costs (small group: never itemized below executive "
+"level)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__bucket_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Bucket"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_sales
+msgid "Business development, pre-sales, marketing."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Buyer"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_kind
+msgid "Buyer Kind"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_department_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Buyer department"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__buyer_project_id
+msgid "Buyer project"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Calculation"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__can_confirm
+msgid "Can Confirm"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__res_company__tnq_finance_bench_mode__capacity
+msgid "Capacity minus billable hours"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_bench_mode
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_bench_mode
+msgid ""
+"Capacity: for delivery staff, (working-calendar hours - billable hours) x standard rate.\n"
+"Timesheet: only hours logged on internal / non-billable projects x standard rate."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__carried_from_month
+msgid "Carried from"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__charge_rule_id
+msgid "Charge rule"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__chargeable
+msgid "Chargeable"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Chargeable categories"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__code
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__code
+msgid "Code"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_res_company
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__company_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__company_id
+msgid "Company"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__buyer_kind__company
+msgid "Company (shared services)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_company
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_company
+msgid "Company P&L"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__basis
+msgid "Company → departments basis"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Compute"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_period_action
+msgid ""
+"Compute the P&amp;L snapshot, review it, then publish it: leaders and "
+"managers only see published periods."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__computed
+msgid "Computed"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__computed_by_id
+msgid "Computed By"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__computed_on
+msgid "Computed On"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__is_partial
+msgid "Computed before the end of the month: provisional figures."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_config
+msgid "Configuration"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Confirm"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Confirm the revenue entry"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_confirm_days
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_confirm_days
+msgid "Confirmation deadline (days)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__confirmed
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Confirmed"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__confirmed_by_id
+msgid "Confirmed By"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__confirmed_on
+msgid "Confirmed On"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Confirmed by %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_by_category
+msgid ""
+"Confirmed revenue of your scope by revenue category (projects, internal "
+"support, sales to other units, ad-hoc)."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Confirmed revenue of your scope by revenue category; internal revenue is "
+"eliminated at company level."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__cost
+msgid "Cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_allocation_rule_line
+msgid "Cost allocation fixed share"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_allocation_rule
+msgid "Cost allocation rule"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_bucket_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_bucket
+msgid "Cost buckets"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_grade
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__tnq_finance_grade_id
+msgid "Cost grade"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_grade_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_grade
+msgid "Cost grades"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_cost_structure
+msgid "Cost structure"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Costs"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Costs and confidentiality"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_cost_structure
+msgid "Costs by bucket, grouped according to your visibility level."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Costs grouped according to your visibility level; hidden costs are not "
+"shown."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Count the entry as confirmed by the buyer department?"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__chargeable
+msgid "Counted by the percentage internal charges."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_period_action
+msgid "Create the monthly closing period"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__create_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__create_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__cross
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__origin__timesheet
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Cross-department timesheets"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__currency_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__invoice
+msgid "Customer invoices"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__as_of
+msgid ""
+"Cut-off date of the last computation: the last day of the month, or the "
+"computation day when the month was not over yet."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__date_from
+msgid "Date From"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__date_to
+msgid "Date To"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__days_pending
+msgid "Days Pending"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Days pending"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Days the buyer has to confirm an internal sale. Unconfirmed entries are then"
+" escalated to an executive."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_confirm_days
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_confirm_days
+msgid ""
+"Days the buyer has to confirm or reject a revenue entry. After that the "
+"entry is escalated to an executive; rejected entries go to an executive at "
+"once."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_charge_default
+msgid ""
+"Default bucket of internal charges paid by autonomous departments to the "
+"company."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__is_default
+msgid "Default for its kind"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_sale_rate
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_sale_rate
+msgid "Default hourly sale rate"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_transfer_markup
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_transfer_markup
+msgid "Default markup on internal sales between units."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_other
+msgid ""
+"Default overhead bucket: unclassified expenses and lumped gray-zone buckets."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rule_action
+msgid "Define how overhead is spread"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rate_action
+msgid "Define standard hourly costs"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_charge_rule_action
+msgid "Define the internal charges of autonomous departments"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_category_action
+msgid "Define the revenue categories"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_delivery
+msgid "Delivery unit (bench)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_hr_department
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__department_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__department_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__department_id
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__buyer_kind__department
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Department"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__project_basis
+msgid "Department → projects basis"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__department_ids
+msgid "Departments"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__name
+msgid "Description"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__detail
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__detail
+msgid "Detail (rows and sources)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__detail_ids
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Details"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Direct"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_bucket.py:0
+msgid ""
+"Direct cost buckets can only be shown in detail or as an amount: merging "
+"them into overhead would change the gross margin (GM1)."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Direct costs"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_direct_labor
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Direct labor"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__direct_labor
+msgid "Direct labor (standard rate)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_manual_cost.py:0
+msgid ""
+"Direct labor and bench are computed from timesheets at standard rates; enter"
+" real payroll in the labor cost variance bucket instead."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rate_action
+msgid ""
+"Direct labor and bench are valued with these blended rates per job position "
+"and/or grade, never with real salaries."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Direct other"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_report__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_report_tnq_finance_report_pnl_monthly__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__display_name
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__draft
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__draft
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Draft"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_charge_rule_level_rule_grade_uniq
+msgid "Each grade can appear once per charge rule."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_hr_employee
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__employee_id
+msgid "Employee"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_delivery
+msgid ""
+"Employees of this department (and its sub-departments) are delivery staff: "
+"their unbilled capacity is counted as bench cost when the bench basis is "
+"'Capacity minus billable hours'."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__department_ids
+msgid ""
+"Empty: every autonomous unit. A rule naming a department applies to the "
+"autonomous units at or below it; among rules with the same name the most "
+"specific one wins."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_allocation_rule__department_ids
+msgid "Empty: every department with a non-zero basis."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_mode
+msgid "Empty: inherit from the parent department (root default: managed)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_rate__date_to
+msgid "Empty: open-ended."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__company_id
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__company_id
+msgid "Empty: shared by all companies."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__date_to
+msgid "End date"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_manual_cost_action
+msgid "Enter costs recorded outside Odoo"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__entry_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__entry_id
+msgid "Entry"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Escalated"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__escalated_on
+msgid "Escalated On"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Escalated to the executives on"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Every autonomous department"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_travel
+msgid ""
+"Expenses and other direct costs of a project (default bucket for project-"
+"tagged costs)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__as_of
+msgid "Figures up to"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_charges_by_item
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_cost_structure
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_gm_by_project
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_loss_projects
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_pending_items
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_by_category
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_by_month
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_revenue_per_head
+#: model:tnq.dashboard.source,category:tnq_finance.src_finance_unit_result_by_month
+msgid "Finance"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_period
+msgid "Finance closing period"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_cost_bucket
+msgid "Finance cost bucket"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_mode
+msgid "Finance mode"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Finance reports are available to leaders, managers and executives."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_category
+msgid "Finance revenue category"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.server,name:tnq_finance.ir_cron_escalate_suspense_ir_actions_server
+msgid "Finance: escalate unconfirmed revenue entries"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "Fixed"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__fixed
+msgid "Fixed amount"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__fixed
+msgid "Fixed percentage"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__line_ids
+msgid "Fixed percentages"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_allocation_rule.py:0
+msgid "Fixed percentages must add up to 100%% (now %s%%)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_follower_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_partner_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "For autonomous units GM2 is the unit result, after internal charges."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_manual_cost_action
+msgid ""
+"For example the real payroll total of delivery staff (bucket \"Labor cost "
+"variance\"), payroll of overhead teams, bonuses or insurance."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__project
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_project
+msgid "From projects"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__loaded_factor
+msgid "Fully-loaded factor"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM1"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM1 %"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_gm_by_project
+msgid "GM1 % and GM2 % of the projects in your scope (lowest first)."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM2"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "GM2 %"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "Generic"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Give the reason of the rejection first."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__grade_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__grade_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Grade"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_employee__tnq_finance_grade_id
+msgid ""
+"Grade used to pick the standard hourly cost rate (with the job position)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_gm_by_project
+msgid "Gross margin % by project"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Gross margin (GM1)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_hr
+msgid "HR & recruiting"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_hr
+msgid "HR team, recruiting fees, training, team building."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__has_message
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__headcount
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__headcount
+msgid "Headcount"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__hidden
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__hidden
+msgid "Hidden (counted in totals, not shown)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__hourly_cost
+msgid "Hourly Cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__tnq_finance_sale_rate
+msgid "Hourly sale rate"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__hours
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__hours
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__hours
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Hours"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Hours changed from %(old)s to %(new)s by the recomputation; the adjusted "
+"amount %(amount)s is kept."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "How the cost of unbilled delivery staff is measured."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__id
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_employee__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_report__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__id
+#: model:ir.model.fields,field_description:tnq_finance.field_project_project__id
+#: model:ir.model.fields,field_description:tnq_finance.field_report_tnq_finance_report_pnl_monthly__id
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__id
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_needaction
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_sms_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_error
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.hr_department_view_form_tnq_finance
+msgid "Inherited from the parent department"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__internal
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__internal
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__category_internal
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Internal"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_it
+msgid "Internal IT"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_it
+msgid "Internal IT, equipment, company-wide software."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_suspense_action
+msgid ""
+"Internal amounts waiting for confirmation or rejected appear here until they are confirmed,\n"
+"                assigned to the buyer, written off or adjusted."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_pending_items
+msgid ""
+"Internal amounts waiting for confirmation or rejected, with the number of "
+"days pending."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_entry_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_revenue_entry
+msgid "Internal and outside-project revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_category_action
+msgid ""
+"Internal categories are one side of an internal pair (eliminated at company level); chargeable\n"
+"                categories form the base of the percentage internal charges."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__internal_charge
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__charge
+msgid "Internal charge"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_charge_rule_level
+msgid "Internal charge amount per cost grade"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_charge_rule
+msgid "Internal charge rule"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_charge_rule_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_charge_rule
+msgid "Internal charge rules"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Internal charges"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_charges_by_item
+msgid "Internal charges by item"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Internal charges income"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Internal charges paid to the company by autonomous departments, per charge. "
+"At company scope internal charges are eliminated: use a department filter."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_charges_by_item
+msgid ""
+"Internal charges paid to the company by your autonomous departments, per "
+"charge. At company scope internal charges are eliminated (the chart is "
+"empty): use a department filter."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__internal_purchase
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_internal_purchase
+msgid "Internal purchase"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Internal revenue needs a buyer: a department or the company (shared "
+"services)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_category__internal
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__category_internal
+msgid ""
+"Internal revenue: one side of an internal pair, eliminated at company scope."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__internal_support
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_internal_support
+msgid "Internal support"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_entry_action
+msgid ""
+"Internal support, services sold to another unit or ad-hoc revenue. Internal entries are confirmed\n"
+"                by the manager of the buyer department; only confirmed entries count in the P&amp;L."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Internal transfer markup"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__is_executive
+msgid "Is Executive"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_is_follower
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__is_seller_manager
+msgid "Is Seller Manager"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__job_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rate_view_search
+msgid "Job position"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_pnl_line.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__journal
+msgid "Journal items"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__none
+msgid "Keep at department level"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__bucket_kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_kind
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__kind
+msgid "Kind"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__label
+msgid "Label"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__name
+msgid ""
+"Label of the charge line. Rules naming a department explicitly override "
+"generic rules with the same name."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__labor_variance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_labor_variance
+msgid "Labor cost variance"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Labor cost variance (real payroll - standard labor)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Labor cost variance (real payroll − standard labor), executive only"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__variance
+msgid "Labor variance"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__write_uid
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_detail__write_date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__leader_visibility
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__leader_visibility
+msgid "Leader Visibility"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_min_team_size
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_min_team_size
+msgid ""
+"Leaders and managers do not see direct labor detail (labor and other direct "
+"costs are merged, hours hidden) for projects or departments with fewer "
+"people than this, so that nobody can infer the cost of an individual."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Leaders and managers do not see labor detail for projects or departments "
+"with fewer people than this."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Leaders and managers will see this period. Publish?"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_licenses
+msgid "Licenses & tools"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__line_ids
+msgid "Line"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__line_count
+msgid "Line Count"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__line_type
+msgid "Line Type"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Lines"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Loading…"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_loss_projects
+msgid "Loss-making projects"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__leader_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__manager_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__leader_visibility__lump
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__manager_visibility__lump
+msgid "Lumped into \"Other operating costs\""
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__hr_department__tnq_finance_mode__managed
+msgid "Managed by the company"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_management
+msgid "Management"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__manager_visibility
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__manager_visibility
+msgid "Manager Visibility"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__origin__manual
+msgid "Manual"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__manual_cost_id
+msgid "Manual Cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__manual
+msgid "Manual cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_manual_cost_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__allow_manual
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_manual
+msgid "Manual costs"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__project_id
+msgid ""
+"Manual entries: project of the seller. Cross-department timesheets: the "
+"buyer project."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_manual_cost
+msgid "Manual monthly cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid ""
+"Markup added to the standard cost of staff working for another autonomous "
+"unit (internal sales). Departments can override it."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_hr_department__tnq_finance_transfer_markup
+msgid "Markup on internal sales between units. Empty or 0: company value."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "Minimum and maximum amounts cannot be negative."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_min_team_size
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_min_team_size
+msgid "Minimum team size for labor detail"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Missing cost buckets: at least one direct labor, other direct cost, overhead"
+" and bench bucket is required."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__mode
+msgid "Mode"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__month
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__month
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__date
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__month
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Month"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__is_partial
+msgid "Month not over"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.report,name:tnq_finance.action_report_pnl_monthly
+msgid "Monthly P&L"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.module.module,summary:base.module_tnq_finance
+msgid ""
+"Monthly P&L by project and department with standard labor cost, overhead "
+"allocation, bench, published periods and visibility-aware gray zones"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_report_tnq_finance_report_pnl_monthly
+msgid "Monthly P&L report"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "Monthly P&amp;L"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__allow_manual
+msgid "Monthly amounts can be entered manually (costs outside Odoo)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__max_amount
+msgid "Monthly maximum"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__min_amount
+msgid "Monthly minimum"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_rate__loaded_factor
+msgid "Multiplier for social charges, equipment, etc. 1.0 = no loading."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__name
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__name
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Name"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_result
+msgid "Net result"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Net:"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__amount
+msgid "New amount"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "No delivery unit"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"No internal purchase bucket: the buyer side of internal revenue entries was "
+"not recorded."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "No published period is available yet."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "No revenue category of kind 'Sale to another unit': create one first."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "No standard rate for: %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_suspense_action
+msgid "No suspense item"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Non-billable hours at standard rate"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__res_company__tnq_finance_bench_mode__timesheet
+msgid "Non-billable timesheets only"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Not confirmed within %(days)s days by %(user)s: escalated to the executives."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__escalated_on
+msgid ""
+"Not confirmed within the deadline (Finance settings): escalated to an "
+"executive on this date."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__note
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__note
+msgid "Note"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Nothing to show in your scope for this month."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_needaction_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_error_counter
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_needaction_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_manual_cost__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__message_has_error_counter
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_office
+msgid "Office & admin"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__internal
+msgid "One side of an internal pair or a charge: eliminated at company scope."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Only computed periods can be published."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only draft manual entries of a department you manage can be deleted."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only draft manual entries of a department you manage can be modified."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Only executives can compute, publish or reset finance periods."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can confirm or reject the entry %s."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can create entries in this state."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Only executives can drill down to source entries."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only executives can resolve suspense items."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Only the manager of the buyer department can confirm or reject the entry %s."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Only the seller department manager can submit the entry %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Open report"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Open the suspense items"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__overhead
+msgid "Operating overhead"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__tnq_in_my_scope
+msgid "Opt In My Scope"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Optimize Finance"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.module.module,shortdesc:base.module_tnq_finance
+msgid "Optimize Suite - Finance (P&L and gray zones)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__origin
+msgid "Origin"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__carried_from_month
+msgid ""
+"Original month of an entry handled after the P&L of that month was "
+"published: it is recorded in the first open month instead (the published "
+"figures never change)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__other
+msgid "Other"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Other costs"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_cost_bucket__kind__direct_other
+msgid "Other direct cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_charge_default
+msgid "Other internal charges"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_other
+msgid "Other operating costs"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Other revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__other
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_other
+msgid "Outside projects / ad-hoc"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Overdue confirmation"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Overhead"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__is_default
+msgid ""
+"Overhead: receives expenses that match no bucket and the lumped amounts (\"Other operating costs\").\n"
+"Other direct cost: receives project-tagged expenses whose account matches no direct bucket."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "P&L %s"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_pnl_line_action
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_graph
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_pivot
+msgid "P&L analysis"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_by_department
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_department
+msgid "P&L by department"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/report/tnq_finance_pnl_report.py:0
+#: model:ir.actions.client,name:tnq_finance.action_pnl_by_project
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_pnl_project
+msgid "P&L by project"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "P&L computed by %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_pnl_line
+msgid "P&L snapshot line"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__pending
+msgid "Pending"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Pending cost – awaiting confirmation:"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Pending for"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Pending revenue – awaiting confirmation:"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__headcount
+msgid "People on the project"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__per_level
+msgid "Per cost grade"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_charge_rule__basis__per_head
+msgid "Per head"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__percentage
+msgid "Percentage"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__rate
+msgid ""
+"Percentage for '% of revenue', amount per person for 'Per head', monthly "
+"amount for 'Fixed amount'."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_charge_rule_action
+msgid ""
+"Percentage of revenue, amount per head, per cost grade or a fixed monthly amount, with optional\n"
+"                monthly minimum and maximum."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__period_id
+msgid "Period"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Period published by %s: leaders and managers can now see it."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Period reset to draft by %s."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__state
+msgid "Period status"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_period_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_period
+msgid "Periods"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__analytic_account_ids
+msgid ""
+"Posted journal items distributed to these analytic accounts feed the bucket "
+"(project analytic accounts always take precedence)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_cost_bucket__account_ids
+msgid ""
+"Posted journal items on these accounts feed the bucket. For the labor cost "
+"variance bucket, these are the real payroll accounts."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+msgid "Prev. GM2"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Print PDF"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model:ir.model,name:tnq_finance.model_project_project
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__project_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__project_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__project_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Project"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_loss_projects
+msgid "Projects with a negative contribution margin (GM2)."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Publish"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_period__state__published
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Published"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__published_by_id
+msgid "Published By"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__published_on
+msgid "Published On"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Published before the end of the month: figures up to %s are provisional; "
+"reset and publish again after the month end."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Published period reset to draft by %s (hidden from leaders and managers "
+"until republished)."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Published with %(count)s suspense items (not counted): %(items)s."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__rate
+msgid "Rate"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "Rates must be positive."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__rating_ids
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Real payroll %(real)s - standard labor %(std)s"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_labor_variance
+msgid ""
+"Real payroll (manual or payroll accounts) minus standard labor cost. "
+"Executive-only."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_manual_cost.py:0
+msgid "Real payroll is company-level: leave department and project empty."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_revenue_entry_action
+msgid "Record revenue outside customer invoices"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry_wizard__mode__reject
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Reject"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__reject_reason
+msgid "Reject Reason"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry_wizard
+msgid "Reject or adjust a revenue entry"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__rejected
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Rejected"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid ""
+"Rejected by %(user)s: %(entry)s. Assign it to the buyer, adjust it or write "
+"it off."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Rejected by %(user)s: %(reason)s"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_office
+msgid "Rent, utilities, administration, accounting, legal."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Reset the period %s to draft before recomputing it."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Reset to draft"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Resolve the suspense item"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__basis__revenue
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_allocation_rule__project_basis__revenue
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__revenue
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_entity_table
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__revenue_category_id
+msgid "Revenue Category"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_by_month
+msgid ""
+"Revenue and contribution margin (GM2) of published periods in your scope."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__category_ids
+msgid "Revenue base of '% of revenue'. Empty: chargeable categories."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_by_category
+msgid "Revenue by category"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_by_month
+msgid "Revenue by month"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_category_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__category_ids
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_revenue_category
+msgid "Revenue categories"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__category_id
+msgid "Revenue category"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_revenue_per_head
+msgid ""
+"Revenue divided by the average headcount, compared with the previous period."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Revenue divided by the average monthly headcount of your scope."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"Revenue entries changed since the last computation: P&L recomputed by %s "
+"before publishing."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_revenue_entry_wizard_action
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__entry_id
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__entry
+msgid "Revenue entry"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry
+msgid "Revenue entry (internal or outside projects)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_revenue_entry_detail
+msgid "Revenue entry detail (person x hours)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_revenue_per_head
+msgid "Revenue per head"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,description:tnq_finance.src_finance_unit_result_by_month
+msgid ""
+"Revenue, internal charges and unit result of published periods in your "
+"scope."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule_line__rule_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule_level__rule_id
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__rule_id
+msgid "Rule"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_manual_cost__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__message_has_sms_error
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_category__kind__internal_sale
+#: model:tnq.finance.revenue.category,name:tnq_finance.revenue_cat_internal_sale
+msgid "Sale to another unit"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_sales
+msgid "Sales/BD"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "Scope"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Seller"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__seller_department_id
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Seller department"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Send for confirmation"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_bucket__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_grade__sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__bucket_sequence
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_category__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_internal_purchase
+msgid "Services bought from another unit of the company (direct cost)."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_settings_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_settings
+msgid "Settings"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+msgid "Shared services"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid ""
+"Small team: labor and other direct costs are merged to protect individual "
+"costs"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Small-team guard"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__leader_visibility
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__manager_visibility
+msgid "Snapshot of the bucket visibility at compute time."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_licenses
+msgid "Software licenses and tools bought for a project."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_pnl_line__source
+msgid "Source"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Source lines"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_list
+msgid "Sources"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__spread_to_projects
+msgid "Spread To Projects"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_charge_rule__spread_to_projects
+msgid ""
+"Spread the charge to the department's projects by billable hours (default: "
+"keep it at department level)."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Staff working for other units"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_cost_rate__standard_cost
+msgid "Standard cost / hour"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_rate_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_rate
+msgid "Standard cost rates"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_cost_rate
+msgid "Standard hourly cost rate"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid ""
+"Standard labor cost (hours x standard rates), not real salaries.\n"
+"                            Overhead is shown according to your access level; totals and margins always include every cost."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__state
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__state
+msgid "State"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__line_type__info
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__stat
+msgid "Statistics"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Status"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_subcontractors
+msgid "Subcontractors"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__submitted_on
+msgid "Submitted On"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_period__total_revenue
+msgid ""
+"Sum of every counted revenue line of the period, gross: it includes internal"
+" revenue (internal sales and support between units) and the fee income of "
+"internal charges, which the company P&L eliminates."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_pnl_line__pending
+msgid "Suspense amount: shown but never counted in the margins."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid ""
+"Suspense item: shown in the P&amp;L of both departments but not counted "
+"until it is confirmed."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model:ir.actions.act_window,name:tnq_finance.tnq_finance_suspense_action
+#: model:ir.ui.menu,name:tnq_finance.menu_tnq_finance_suspense
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_pending_items
+#: model_terms:ir.ui.view,arch_db:tnq_finance.res_config_settings_view_form_tnq_finance
+msgid "Suspense items"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_allocation_rule__department_ids
+msgid "Target departments"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__tnq_in_my_scope
+msgid "Technical: entry of a department managed by the current user."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__is_executive
+msgid "Technical: the current user is an executive."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__is_seller_manager
+msgid "Technical: the current user manages the seller department."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__can_confirm
+msgid "Technical: the current user may confirm or reject the entry."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"The Total adds up the departments gross: it includes internal revenue "
+"(internal sales and support between units) and the fee income of internal "
+"charges (Shared services), which the company P&L eliminates."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_cost_bucket_code_company_uniq
+msgid "The bucket code must be unique per company."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The buyer department must differ from the seller department."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "The company P&L is reserved to executives."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid ""
+"The cost stays with the seller department and no revenue is recorded. "
+"Continue?"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_rate.py:0
+msgid "The end date cannot be before the start date."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The entry %(entry)s is not in a suitable status (%(state)s)."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid ""
+"The entry is sent again to the buyer for confirmation with the new amount;\n"
+"                    recomputing the period keeps it."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_bucket.py:0
+msgid "The labor cost variance is executive-only: it must stay hidden."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "The minimum amount cannot exceed the maximum amount."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.report_pnl_monthly
+msgid "The month is not over: provisional figures up to"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid ""
+"The month is not over: provisional figures. Bench and monthly internal "
+"charges only cover the days elapsed."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "The period %(old)s is published: recorded in the period %(new)s."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid ""
+"The snapshot stopped before the data available today: P&L recomputed by %s "
+"before publishing."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_charge_rule.py:0
+msgid "The validity end date is before its start date."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.constraint,message:tnq_finance.constraint_tnq_finance_period_month_company_uniq
+msgid "There is already a period for this month."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid ""
+"This bucket is computed from timesheets (or capacity) at standard hourly "
+"rates."
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_direct_labor
+msgid ""
+"Timesheet hours x standard hourly rate (job/grade). Never real salaries."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_pnl_line.py:0
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__timesheet
+msgid "Timesheets"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Timesheets at standard rate"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_list
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_list
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rule_view_form
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_suspense_view_list
+msgid "Total"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_cost
+msgid "Total Cost"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__total_revenue
+msgid "Total Revenue"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_period_view_form
+msgid "Totals (executive)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "Totals include costs that are not itemized at your access level."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_hr_department__tnq_finance_transfer_markup
+#: model:ir.model.fields,field_description:tnq_finance.field_res_company__tnq_finance_transfer_markup
+#: model:ir.model.fields,field_description:tnq_finance.field_res_config_settings__tnq_finance_transfer_markup
+msgid "Transfer markup (%)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,name:tnq_finance.bucket_travel
+msgid "Travel & expenses"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_pnl_line_view_search
+msgid "Type"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Unassigned"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_pnl_line__source__capacity
+msgid "Unbilled capacity"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+msgid "Unbilled capacity at standard rate"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_bench
+msgid ""
+"Unbilled capacity of delivery staff at standard rate, allocated to the "
+"department's projects."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid ""
+"Unconfirmed internal amounts: shown in the P&L, never counted. Rejected "
+"items in red."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.js:0
+msgid "Unit result"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.dashboard.source,name:tnq_finance.src_finance_unit_result_by_month
+msgid "Unit result by month"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_report.py:0
+msgid "Unknown report scope."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Unsupported search on %s."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Use the confirmation buttons to change the status of an entry."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_project_project__tnq_finance_sale_rate
+msgid ""
+"Used for accrued (unbilled) T&M revenue. Empty: the company default rate is "
+"used."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_res_company__tnq_finance_sale_rate
+#: model:ir.model.fields,help:tnq_finance.field_res_config_settings__tnq_finance_sale_rate
+msgid "Used for accrued revenue when the project has no own hourly sale rate."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__date_from
+msgid "Valid from"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_charge_rule__date_to
+msgid "Valid to"
+msgstr ""
+
+#. module: tnq_finance
+#: model:tnq.finance.cost.bucket,note:tnq_finance.bucket_subcontractors
+msgid ""
+"Vendor bills of subcontractors tagged with the project analytic account."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model,name:tnq_finance.model_tnq_finance_report
+msgid "Viewer-aware P&L report service"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "Visibility (executives always see detail)"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__to_confirm
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Waiting for confirmation"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,help:tnq_finance.field_tnq_finance_revenue_entry__tnq_awaiting_me
+msgid ""
+"Waiting for confirmation and confirmed by the current user: manager of the "
+"buyer department, or executive for ad-hoc entries and sales to the company."
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_revenue_entry__tnq_awaiting_me
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_search
+msgid "Waiting for my confirmation"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields,field_description:tnq_finance.field_tnq_finance_period__warning_note
+msgid "Warning Note"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "What goes into this bucket"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_wizard_view_form
+msgid "Why is this amount not accepted?"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.actions.act_window,help:tnq_finance.tnq_finance_rule_action
+msgid ""
+"Without a rule, a bucket is allocated to departments by headcount, then to "
+"their projects by billable hours."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "Write off"
+msgstr ""
+
+#. module: tnq_finance
+#: model:ir.model.fields.selection,name:tnq_finance.selection__tnq_finance_revenue_entry__state__written_off
+msgid "Written off"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "Written off by %s: the cost stays with the seller, no revenue."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "You can only create entries for an autonomous department you manage."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_revenue_entry.py:0
+msgid "You cannot change this entry."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "days."
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_manual_cost_view_form
+msgid "e.g. Delivery payroll (real), office rent"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_charge_rule_view_form
+msgid "e.g. HR service fee"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_bucket_view_form
+msgid "e.g. Office & admin"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_rule_view_form
+msgid "e.g. Office by headcount"
+msgstr ""
+
+#. module: tnq_finance
+#: model_terms:ir.ui.view,arch_db:tnq_finance.tnq_finance_revenue_entry_view_form
+msgid "e.g. QA support for the mobile team"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "h)"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "prev."
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-python
+#: code:addons/tnq_finance/models/tnq_finance_period.py:0
+#: code:addons/tnq_finance/tests/test_autonomy.py:0
+msgid "share of autonomous departments, kept in Shared services"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "small team"
+msgstr ""
+
+#. module: tnq_finance
+#. odoo-javascript
+#: code:addons/tnq_finance/static/src/pnl_report/pnl_report.xml:0
+msgid "vs prev."
+msgstr ""

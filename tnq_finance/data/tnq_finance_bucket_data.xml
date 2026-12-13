@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="bucket_direct_labor" model="tnq.finance.cost.bucket">
+            <field name="name">Direct labor</field>
+            <field name="code">DIRECT_LABOR</field>
+            <field name="kind">direct_labor</field>
+            <field name="sequence">10</field>
+            <field name="leader_visibility">detail</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="False"/>
+            <field name="note">Timesheet hours x standard hourly rate (job/grade). Never real salaries.</field>
+        </record>
+        <record id="bucket_subcontractors" model="tnq.finance.cost.bucket">
+            <field name="name">Subcontractors</field>
+            <field name="code">SUBCONTRACTORS</field>
+            <field name="kind">direct_other</field>
+            <field name="sequence">20</field>
+            <field name="leader_visibility">detail</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Vendor bills of subcontractors tagged with the project analytic account.</field>
+        </record>
+        <record id="bucket_licenses" model="tnq.finance.cost.bucket">
+            <field name="name">Licenses &amp; tools</field>
+            <field name="code">LICENSES</field>
+            <field name="kind">direct_other</field>
+            <field name="sequence">30</field>
+            <field name="leader_visibility">detail</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Software licenses and tools bought for a project.</field>
+        </record>
+        <record id="bucket_travel" model="tnq.finance.cost.bucket">
+            <field name="name">Travel &amp; expenses</field>
+            <field name="code">TRAVEL</field>
+            <field name="kind">direct_other</field>
+            <field name="sequence">40</field>
+            <field name="leader_visibility">detail</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="True"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Expenses and other direct costs of a project (default bucket for project-tagged costs).</field>
+        </record>
+        <record id="bucket_hr" model="tnq.finance.cost.bucket">
+            <field name="name">HR &amp; recruiting</field>
+            <field name="code">HR</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">50</field>
+            <field name="leader_visibility">lump</field>
+            <field name="manager_visibility">amount</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">HR team, recruiting fees, training, team building.</field>
+        </record>
+        <record id="bucket_office" model="tnq.finance.cost.bucket">
+            <field name="name">Office &amp; admin</field>
+            <field name="code">OFFICE</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">60</field>
+            <field name="leader_visibility">lump</field>
+            <field name="manager_visibility">amount</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Rent, utilities, administration, accounting, legal.</field>
+        </record>
+        <record id="bucket_it" model="tnq.finance.cost.bucket">
+            <field name="name">Internal IT</field>
+            <field name="code">IT</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">70</field>
+            <field name="leader_visibility">lump</field>
+            <field name="manager_visibility">amount</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Internal IT, equipment, company-wide software.</field>
+        </record>
+        <record id="bucket_sales" model="tnq.finance.cost.bucket">
+            <field name="name">Sales/BD</field>
+            <field name="code">SALES</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">80</field>
+            <field name="leader_visibility">lump</field>
+            <field name="manager_visibility">amount</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Business development, pre-sales, marketing.</field>
+        </record>
+        <record id="bucket_management" model="tnq.finance.cost.bucket">
+            <field name="name">Management</field>
+            <field name="code">MANAGEMENT</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">90</field>
+            <field name="leader_visibility">lump</field>
+            <field name="manager_visibility">lump</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Board and management costs (small group: never itemized below executive level).</field>
+        </record>
+        <record id="bucket_other" model="tnq.finance.cost.bucket">
+            <field name="name">Other operating costs</field>
+            <field name="code">OTHER</field>
+            <field name="kind">overhead</field>
+            <field name="sequence">100</field>
+            <field name="leader_visibility">amount</field>
+            <field name="manager_visibility">amount</field>
+            <field name="is_default" eval="True"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Default overhead bucket: unclassified expenses and lumped gray-zone buckets.</field>
+        </record>
+        <record id="bucket_bench" model="tnq.finance.cost.bucket">
+            <field name="name">Bench</field>
+            <field name="code">BENCH</field>
+            <field name="kind">bench</field>
+            <field name="sequence">110</field>
+            <field name="leader_visibility">amount</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="False"/>
+            <field name="note">Unbilled capacity of delivery staff at standard rate, allocated to the department's projects.</field>
+        </record>
+        <record id="bucket_labor_variance" model="tnq.finance.cost.bucket">
+            <field name="name">Labor cost variance</field>
+            <field name="code">LABOR_VARIANCE</field>
+            <field name="kind">labor_variance</field>
+            <field name="sequence">120</field>
+            <field name="leader_visibility">hidden</field>
+            <field name="manager_visibility">hidden</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Real payroll (manual or payroll accounts) minus standard labor cost. Executive-only.</field>
+        </record>
+        <record id="bucket_internal_purchase" model="tnq.finance.cost.bucket">
+            <field name="name">Internal purchase</field>
+            <field name="code">internal_purchase</field>
+            <field name="kind">internal_purchase</field>
+            <field name="sequence">35</field>
+            <field name="leader_visibility">detail</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="False"/>
+            <field name="allow_manual" eval="True"/>
+            <field name="note">Services bought from another unit of the company (direct cost).</field>
+        </record>
+        <record id="bucket_charge_default" model="tnq.finance.cost.bucket">
+            <field name="name">Other internal charges</field>
+            <field name="code">charge_default</field>
+            <field name="kind">internal_charge</field>
+            <field name="sequence">105</field>
+            <field name="leader_visibility">amount</field>
+            <field name="manager_visibility">detail</field>
+            <field name="is_default" eval="True"/>
+            <field name="allow_manual" eval="False"/>
+            <field name="note">Default bucket of internal charges paid by autonomous departments to the company.</field>
+        </record>
+    </data>
+</odoo>
